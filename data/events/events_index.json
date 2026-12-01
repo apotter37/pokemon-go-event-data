@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 08:06:09",
+  "generated_at": "2026-12-01 01:52:45",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -105,15 +105,6 @@
       "source_url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/"
     },
     {
-      "id": "clefable_super_mega_raid_day",
-      "title": "Clefable Super Mega Raid Day",
-      "category": "Raid Day",
-      "date_text": "Sat, Nov 28, at 5:00 PM",
-      "file": "current/clefable_super_mega_raid_day.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/"
-    },
-    {
       "id": "minior_showers_perseids_2027",
       "title": "Minior Showers: Perseids 2027",
       "category": "Event",
@@ -179,13 +170,13 @@
   ],
   "upcoming": [
     {
-      "id": "raid_day_december_2026",
-      "title": "Raid Day December 2026",
+      "id": "clone_special_raid_day",
+      "title": "Clone Special Raid Day",
       "category": "Raid Day",
-      "date_text": "Sat, Dec 19, at 5:00 PM",
-      "file": "upcoming/raid_day_december_2026.json",
+      "date_text": "Sat, Dec 19, at 11:59 PM",
+      "file": "upcoming/clone_special_raid_day.json",
       "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/raid-day-december-2026/"
+      "source_url": "https://leekduck.com/events/clone-special-raid-day-2026/"
     },
     {
       "id": "hatch_day_december_2026",

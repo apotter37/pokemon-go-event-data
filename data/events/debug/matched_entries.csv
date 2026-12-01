@@ -84,6 +84,18 @@ tropical_paradise,Tropical Paradise,Wingull,False,Normal/Wingull.png,Raids — N
 tropical_paradise,Tropical Paradise,Slakoth,False,Normal/Slakoth.png,Raids — Normal,Raid,Raids,,,Slakoth
 tropical_paradise,Tropical Paradise,Slakoth,True,Shiny/Slakoth_shiny.png,Raids — Shiny,Raid,Raids,,,Slakoth
 tropical_paradise,Tropical Paradise,Slakoth,False,Normal/Slakoth.png,Raids — Normal,Raid,Raids,,,Slakoth
+tropical_paradise,Tropical Paradise,Rowlet,False,Normal/Rowlet.png,Raids — Normal,Raid,Raids,,,Rowlet
+tropical_paradise,Tropical Paradise,Rowlet,True,Shiny/Rowlet_shiny.png,Raids — Shiny,Raid,Raids,,,Rowlet
+tropical_paradise,Tropical Paradise,Rowlet,False,Normal/Rowlet.png,Raids — Normal,Raid,Raids,,,Rowlet
+tropical_paradise,Tropical Paradise,Litten,False,Normal/Litten.png,Raids — Normal,Raid,Raids,,,Litten
+tropical_paradise,Tropical Paradise,Litten,True,Shiny/Litten_shiny.png,Raids — Shiny,Raid,Raids,,,Litten
+tropical_paradise,Tropical Paradise,Litten,False,Normal/Litten.png,Raids — Normal,Raid,Raids,,,Litten
+tropical_paradise,Tropical Paradise,Popplio,False,Normal/Popplio.png,Raids — Normal,Raid,Raids,,,Popplio
+tropical_paradise,Tropical Paradise,Popplio,True,Shiny/Popplio_shiny.png,Raids — Shiny,Raid,Raids,,,Popplio
+tropical_paradise,Tropical Paradise,Popplio,False,Normal/Popplio.png,Raids — Normal,Raid,Raids,,,Popplio
+tropical_paradise,Tropical Paradise,Sandygast,False,Normal/Sandygast.png,Raids — Normal,Raid,Raids,,,Sandygast
+tropical_paradise,Tropical Paradise,Sandygast,True,Shiny/Sandygast_shiny.png,Raids — Shiny,Raid,Raids,,,Sandygast
+tropical_paradise,Tropical Paradise,Sandygast,False,Normal/Sandygast.png,Raids — Normal,Raid,Raids,,,Sandygast
 tropical_paradise,Tropical Paradise,Snorlax,False,Normal/Snorlax.png,Raids — Normal,Raid,Raids,,,You might even encounter Snorlax!
 tropical_paradise,Tropical Paradise,Snorlax,False,Normal/Snorlax.png,Raids — Normal,Raid,Raids,,,Snorlax
 tropical_paradise,Tropical Paradise,Snorlax,True,Shiny/Snorlax_shiny.png,Raids — Shiny,Raid,Raids,,,Snorlax
@@ -108,23 +120,31 @@ tropical_paradise,Tropical Paradise,Frillish,False,Normal/Frillish.png,Raids —
 tropical_paradise,Tropical Paradise,Frillish,False,Normal/Frillish.png,Raids — Male — Normal,Raid,Raids,,,Frillish (Male) 100% IV CP Level 20 718 Level 25 898 Weather boosted in
 tropical_paradise,Tropical Paradise,Frillish,True,Shiny/Frillish_shiny.png,Raids — Male — Shiny,Raid,Raids,,,Frillish (Male) 100% IV CP Level 20 718 Level 25 898 Weather boosted in
 tropical_paradise,Tropical Paradise,Frillish,False,Normal/Frillish.png,Raids — Male — Normal,Raid,Raids,,,Frillish (Male)
-tropical_paradise,Tropical Paradise,Sandygast,False,Normal/Sandygast.png,Raids — Normal,Raid,Raids,,,Sandygast 100% IV CP Level 20 705 Level 25 881 Weather boosted in
-tropical_paradise,Tropical Paradise,Sandygast,True,Shiny/Sandygast_shiny.png,Raids — Shiny,Raid,Raids,,,Sandygast 100% IV CP Level 20 705 Level 25 881 Weather boosted in
-tropical_paradise,Tropical Paradise,Sandygast,False,Normal/Sandygast.png,Raids — Normal,Raid,Raids,,,Sandygast
-tropical_paradise,Tropical Paradise,Tentacool,False,Normal/Tentacool.png,Field Research — Mega — Normal,Research,Field Research,,,"Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
-tropical_paradise,Tropical Paradise,Shellder,False,Normal/Shellder.png,Field Research — Mega — Normal,Research,Field Research,,,"Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
-tropical_paradise,Tropical Paradise,Psyduck,False,Normal/Psyduck.png,Field Research — Mega — Normal,Research,Field Research,,,"Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
-tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Field Research — Mega — Normal,Research,Field Research,,,"Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
-tropical_paradise,Tropical Paradise,Psyduck,False,Normal/Psyduck.png,Field Research — Normal,Research,Field Research,,,Psyduck
-tropical_paradise,Tropical Paradise,Psyduck,True,Shiny/Psyduck_shiny.png,Field Research — Shiny,Research,Field Research,,,Psyduck
-tropical_paradise,Tropical Paradise,Psyduck,False,Normal/Psyduck.png,Field Research — Normal,Research,Field Research,,,Psyduck
-tropical_paradise,Tropical Paradise,Tentacool,False,Normal/Tentacool.png,Field Research — Normal,Research,Field Research,,,Tentacool
-tropical_paradise,Tropical Paradise,Tentacool,True,Shiny/Tentacool_shiny.png,Field Research — Shiny,Research,Field Research,,,Tentacool
-tropical_paradise,Tropical Paradise,Tentacool,False,Normal/Tentacool.png,Field Research — Normal,Research,Field Research,,,Tentacool
-tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Field Research — Mega — Normal,Research,Field Research,,,Slowbro Mega Energy
-tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Bonuses — Normal,Bonus,Bonuses,,,Pyukumuku will be available in its Shiny variant from its debut!
-tropical_paradise,Tropical Paradise,Pyukumuku,True,Shiny/Pyukumuku_shiny.png,Bonuses — Shiny,Bonus,Bonuses,,,Pyukumuku will be available in its Shiny variant from its debut!
-tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Bonuses — Normal,Bonus,Bonuses,,,Pyukumuku
+tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Field Research — Mega — Normal,Research,Field Research,,,Power up Water‐type Pokemon 10 times REWARD ×25 Slowbro Mega Energy ×25
+tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Eggs — Mega — Normal,Raid,Eggs,,,GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily task Catch 10 Water-type Pokemon 100 points Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact
+tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Eggs — Mega — Normal,Raid,Eggs,,,GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily task Catch 10 Water-type Pokemon 100 points Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact
+tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Eggs — Mega — Normal,Egg,Eggs,,,Rank up to encounter Pyukumuku and earn Slowbro Mega Energy!
+tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Eggs — Mega — Normal,Egg,Eggs,,,Rank up to encounter Pyukumuku and earn Slowbro Mega Energy!
+tropical_paradise,Tropical Paradise,Slowbro,False,Mega/Slowbro_mega.png,Incense — Mega — Normal,Incense,Incense,,,Slowbro Mega Energy ×150 Incense ×2
+tropical_paradise,Tropical Paradise,Slakoth,False,Normal/Slakoth.png,Incense — Normal,Incense,Incense,,,Slakoth
+tropical_paradise,Tropical Paradise,Shellder,False,Normal/Shellder.png,Incense — Normal,Incense,Incense,,,Rowlet Shellder
+tropical_paradise,Tropical Paradise,Rowlet,False,Normal/Rowlet.png,Incense — Normal,Incense,Incense,,,Rowlet Shellder
+tropical_paradise,Tropical Paradise,Staryu,False,Normal/Staryu.png,Incense — Normal,Incense,Incense,,,Litten Staryu
+tropical_paradise,Tropical Paradise,Litten,False,Normal/Litten.png,Incense — Normal,Incense,Incense,,,Litten Staryu
+tropical_paradise,Tropical Paradise,Popplio,False,Normal/Popplio.png,Incense — Normal,Incense,Incense,,,Popplio Shellder
+tropical_paradise,Tropical Paradise,Lombre,False,Normal/Lombre.png,Incense — Normal,Incense,Incense,,,Lotad Lombre
+tropical_paradise,Tropical Paradise,Lotad,False,Normal/Lotad.png,Incense — Normal,Incense,Incense,,,Lotad Lombre
+tropical_paradise,Tropical Paradise,Frillish,False,Normal/Frillish.png,Incense — Male Female — Normal,Incense,Incense,,,Frillish (Female) Frillish (Male)
+tropical_paradise,Tropical Paradise,Frillish,False,Normal/Frillish.png,Incense — Male — Normal,Incense,Incense,,,Frillish (Male)
+tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Incense — Normal,Incense,Incense,,,Pyukumuku
+tropical_paradise,Tropical Paradise,Cherubi,False,Normal/Cherubi.png,Incense — Normal,Incense,Incense,,,Cherubi
+tropical_paradise,Tropical Paradise,Slowking,False,Normal/Slowking.png,Incense — Normal,Incense,Incense,,,Slowbro Slowking
+tropical_paradise,Tropical Paradise,Slowbro,False,Normal/Slowbro.png,Incense — Normal,Incense,Incense,,,Slowbro Slowking
+tropical_paradise,Tropical Paradise,Sandygast,False,Normal/Sandygast.png,Incense — Normal,Incense,Incense,,,Sandygast
+tropical_paradise,Tropical Paradise,Lapras,False,Normal/Lapras.png,Incense — Normal,Incense,Incense,,,Lapras
+tropical_paradise,Tropical Paradise,Snorlax,False,Normal/Snorlax.png,Incense — Normal,Incense,Incense,,,Snorlax
+tropical_paradise,Tropical Paradise,Pyukumuku,False,Normal/Pyukumuku.png,Incense — Normal,Incense,Incense,,,Pyukumuku will be available in its Shiny variant from its debut!
+tropical_paradise,Tropical Paradise,Pyukumuku,True,Shiny/Pyukumuku_shiny.png,Incense — Shiny,Incense,Incense,,,Pyukumuku will be available in its Shiny variant from its debut!
 twilight_wishes,Twilight Wishes,Rockruff,False,Normal/Rockruff.png,Raids — Scarf — Normal,Raid,Raids,,,"Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass."
 twilight_wishes,Twilight Wishes,Rockruff,True,Shiny/Rockruff_shiny.png,Raids — Scarf — Shiny,Raid,Raids,,,"Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass."
 twilight_wishes,Twilight Wishes,Umbreon,False,Costume/Pikachu_umbreon.png,Raids — Scarf — Normal,Raid,Raids,,,"Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass."
@@ -259,22 +279,6 @@ twilight_wishes,Twilight Wishes,Elgyem,True,Shiny/Elgyem_shiny.png,Eggs — Shin
 twilight_wishes,Twilight Wishes,Beheeyem,False,Normal/Beheeyem.png,Eggs — Normal,Egg,Eggs,,,Beheeyem
 twilight_wishes,Twilight Wishes,Beheeyem,True,Shiny/Beheeyem_shiny.png,Eggs — Shiny,Egg,Eggs,,,Beheeyem
 twilight_wishes,Twilight Wishes,Beheeyem,False,Normal/Beheeyem.png,Eggs — Normal,Egg,Eggs,,,Beheeyem
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raid Day — Saturday — Mega Super — Normal,Raid,Raid Day,Saturday,,"Clefable Super Mega Raid Day Raid Day Event Time Saturday, November 28, 2026, 2:00 PM — 5:00 PM Local Time Add to calendar ▾ Share Share this event Copy"
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Saturday — Mega Super — Normal,Raid,Raids,Saturday,,"Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST Receive up to six free Raid Passes from spinning Gym Photo Discs Clefable caught from Super Mega Raids will have Mega Level 1 unlocked Increased chance of encountering Shiny Clefable from Super Mega Raids"
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,True,Shiny/Clefable_shiny.png,Raids — Saturday — Mega Super — Shiny,Raid,Raids,Saturday,,"Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST Receive up to six free Raid Passes from spinning Gym Photo Discs Clefable caught from Super Mega Raids will have Mega Level 1 unlocked Increased chance of encountering Shiny Clefable from Super Mega Raids"
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Saturday — Mega Super — Normal,Raid,Raids,Saturday,,Clefable caught from Super Mega Raids will have Mega Level 1 unlocked
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Bonuses — Saturday — Mega — Normal,Bonus,Bonuses,Saturday,,Mega Clefable Debut
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Sunday — Mega — Normal,Raid,Raids,Sunday,,Mega Clefable at Mega Level 1 or higher will receive a boost to Moonblast+'s base power. This bonus does not apply in GO Battle League.
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Sunday — Mega Super — Normal,Raid,Raids,Sunday,,Mega Clefable at Super Max Level will receive a CP boost.
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Clefable
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,True,Shiny/Clefable_shiny.png,Raids — Sunday — Shiny,Raid,Raids,Sunday,,Clefable
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Clefable
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Metagross,False,Normal/Metagross.png,Timed Research — Sunday — Normal,Research,Timed Research,Sunday,,"Timed Research will be available during the event, with rewards including one Premium Battle Pass and an encounter with Metagross ."
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Lure Encounters — Sunday — Mega Super — Normal,Raid,Lure Encounters,Sunday,,Clefable Super Mega Raid Day (1/1)
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Metagross,False,Normal/Metagross.png,Lure Encounters — Sunday — Normal,Lure,Lure Encounters,Sunday,,Catch 1 Pokemon Metagross
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Metagross,False,Mega/Metagross_mega.png,Lure Encounters — Sunday — Mega — Normal,Lure,Lure Encounters,Sunday,,Power up Pokemon 15 times ×300 Metagross Mega Energy ×300
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,False,Normal/Clefable.png,Raids — Sunday — Mega Super — Normal,Raid,Raids,Sunday,,Trainers will have an increased chance of encountering Shiny Clefable from Super Mega Raids.
-clefable_super_mega_raid_day,Clefable Super Mega Raid Day,Clefable,True,Shiny/Clefable_shiny.png,Raids — Sunday — Mega Super — Shiny,Raid,Raids,Sunday,,Trainers will have an increased chance of encountering Shiny Clefable from Super Mega Raids.
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Pikachu,False,Normal/Pikachu.png,Timed Research — Normal,Research,Timed Research,,,"Pokemon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokemon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background."
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Lucario,False,Normal/Lucario.png,Timed Research — Normal,Research,Timed Research,,,"Pokemon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokemon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background."
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Meowth,False,Normal/Meowth.png,Timed Research — Normal,Research,Timed Research,,,"Pokemon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokemon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background."
@@ -297,6 +301,16 @@ pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,P
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Fuecoco,False,Normal/Fuecoco.png,Timed Research — Normal,Research,Timed Research,,,Make 3 Nice Throws Fuecoco
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Quaxly,False,Normal/Quaxly.png,Timed Research — Normal,Research,Timed Research,,,Spin 4 PokeStops or Gyms Quaxly
 pokemon_go_and_duolingo_timed_research,Pokémon GO and Duolingo Timed Research,Sprigatito,False,Normal/Sprigatito.png,Timed Research — Normal,Research,Timed Research,,,Power up Pokemon 6 times Sprigatito
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Raids — Saturday — Normal,Raid,Raids,Saturday,,"Armored Mewtwo and Clone Pokemon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokemon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time."
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Bonuses — Sunday — Origin — Normal,Bonus,Bonuses,Sunday,,The Origin of Armored Mewtwo and Clone Pokemon
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Bonuses — Sunday — Normal,Bonus,Bonuses,Sunday,,"These Pokemon appeared in the 2019 movie Pokemon: Mewtwo Strikes Back — Evolution , now streaming on Netflix."
+clone_special_raid_day,Clone Special Raid Day,Pikachu,False,Normal/Pikachu.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Pikachu
+clone_special_raid_day,Clone Special Raid Day,Venusaur,False,Normal/Venusaur.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Venusaur
+clone_special_raid_day,Clone Special Raid Day,Charizard,False,Normal/Charizard.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Charizard
+clone_special_raid_day,Clone Special Raid Day,Blastoise,False,Normal/Blastoise.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Blastoise
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Armored Mewtwo
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Shiny Armored Mewtwo and Shiny Clone Pokemon will not be available during this event.
+clone_special_raid_day,Clone Special Raid Day,Mewtwo,True,Shiny/Mewtwo_shiny.png,Raids — Sunday — Shiny,Raid,Raids,Sunday,,Shiny Armored Mewtwo and Shiny Clone Pokemon will not be available during this event.
 december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Pawniard
 december_community_day_2026,December Community Day 2026,Bisharp,False,Normal/Bisharp.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Bisharp
 december_community_day_2026,December Community Day 2026,Kingambit,False,Normal/Kingambit.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Kingambit
