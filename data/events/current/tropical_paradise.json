@@ -6,7 +6,7 @@
   "date_text": "Mon, Dec 7, at 8:00 PM",
   "source": "LeekDuck",
   "source_url": "https://leekduck.com/events/tropical-paradise-2026/",
-  "generated_at": "2026-12-01 01:52:22",
+  "generated_at": "2026-12-02 10:45:24",
   "entries": [
     {
       "dex": 80,
@@ -336,7 +336,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Mega",
-      "source_text": "GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily task Catch 10 Water-type Pokemon 100 points Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact"
+      "source_text": "GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily tasks Catch 10 Water-type Pokemon 100 PTS Deluxe Catch 10 Water-type Pokemon 100 PTS Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact"
     },
     {
       "dex": 771,
@@ -351,7 +351,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Mega",
-      "source_text": "GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily task Catch 10 Water-type Pokemon 100 points Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact"
+      "source_text": "GO Pass: Tropical Paradise Rank up to encounter Pyukumuku and earn Slowbro Mega Energy! Daily tasks Catch 10 Water-type Pokemon 100 PTS Deluxe Catch 10 Water-type Pokemon 100 PTS Bonus points Up to 500 extra points daily Win a raid 100 PTS Hatch an Egg 40 PTS Catch a Pokemon 5 PTS Points / rank 100 Detailed Compact"
     },
     {
       "dex": 50,
@@ -939,6 +939,36 @@
       "source_text": "Pyukumuku"
     },
     {
+      "dex": 54,
+      "name": "Psyduck",
+      "uri": "file:///android_asset/Pokemon/Normal/Psyduck.png",
+      "label": "Field Research — Mega — Normal",
+      "availability": "Research",
+      "section": "Field Research",
+      "day": "",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Mega",
+      "source_text": "Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
+    },
+    {
+      "dex": 72,
+      "name": "Tentacool",
+      "uri": "file:///android_asset/Pokemon/Normal/Tentacool.png",
+      "label": "Field Research — Mega — Normal",
+      "availability": "Research",
+      "section": "Field Research",
+      "day": "",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Mega",
+      "source_text": "Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
+    },
+    {
       "dex": 80,
       "name": "Slowbro",
       "uri": "file:///android_asset/Pokemon/Mega/Slowbro_mega.png",
@@ -951,7 +981,22 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Mega",
-      "source_text": "Power up Water‐type Pokemon 10 times REWARD ×25 Slowbro Mega Energy ×25"
+      "source_text": "Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
+    },
+    {
+      "dex": 90,
+      "name": "Shellder",
+      "uri": "file:///android_asset/Pokemon/Normal/Shellder.png",
+      "label": "Field Research — Mega — Normal",
+      "availability": "Research",
+      "section": "Field Research",
+      "day": "",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Mega",
+      "source_text": "Complete event-themed Field Research tasks to earn Slowbro Mega Energy and encounters with event-themed Pokemon, including Psyduck, Tentacool, Shellder, and more!"
     },
     {
       "dex": 80,
