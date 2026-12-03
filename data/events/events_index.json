@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 10:45:40",
+  "generated_at": "2026-12-03 15:00:28",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -87,15 +87,6 @@
       "source_url": "https://leekduck.com/events/new-years-2027/"
     },
     {
-      "id": "twilight_wishes",
-      "title": "Twilight Wishes",
-      "category": "Event",
-      "date_text": "Mon, Nov 30, at 8:00 PM",
-      "file": "current/twilight_wishes.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/twilight-wishes-2026/"
-    },
-    {
       "id": "minior_showers_eta_aquariids_2027",
       "title": "Minior Showers: Eta Aquariids 2027",
       "category": "Event",
@@ -123,6 +114,15 @@
       "source_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
     },
     {
+      "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027",
+      "title": "Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027",
+      "category": "Event",
+      "date_text": "Sun, Feb 28, at 6:00 PM",
+      "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
       "id": "pokemon_go_and_duolingo_timed_research",
       "title": "Pokémon GO and Duolingo Timed Research",
       "category": "Event",
@@ -139,33 +139,6 @@
       "file": "current/minior_showers_geminids_2026.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/minior-showers-geminids-2026/"
-    },
-    {
-      "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027",
-      "title": "Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027",
-      "category": "Event",
-      "date_text": "",
-      "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
-    },
-    {
-      "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_kaohsiung_2027",
-      "title": "Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Kaohsiung 2027",
-      "category": "Event",
-      "date_text": "",
-      "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_kaohsiung_2027.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
-    },
-    {
-      "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_los_angeles_2027",
-      "title": "Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Los Angeles 2027",
-      "category": "Event",
-      "date_text": "",
-      "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_los_angeles_2027.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
     }
   ],
   "upcoming": [

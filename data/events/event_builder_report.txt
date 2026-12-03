@@ -1,14 +1,14 @@
 Pokemon GO Event Builder Report
 ========================================
-Events kept after cleanup: 27
-Current events: 18
+Events kept after cleanup: 24
+Current events: 15
 Upcoming events: 9
-Official news items found: 7
+Official news items found: 8
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 455
-Unmatched candidates: 18
-No-match debug rows: 18
+Matched entries: 607
+Unmatched candidates: 32
+No-match debug rows: 32
 
 Events written:
 - [current] Event: Research adidas × Pokemon Timed Research
@@ -33,7 +33,7 @@ Events written:
   URL: https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/
 - [current] Event: Winter Holiday 2026
   Date: Mon, Dec 28, at 8:00 PM
-  Entries: 0
+  Entries: 46
   File: current/winter_holiday_2026.json
   URL: https://leekduck.com/events/winter-holiday-2026/
 - [current] Event: Tropical Paradise
@@ -56,11 +56,6 @@ Events written:
   Entries: 0
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
-- [current] Event: Twilight Wishes
-  Date: Mon, Nov 30, at 8:00 PM
-  Entries: 90
-  File: current/twilight_wishes.json
-  URL: https://leekduck.com/events/twilight-wishes-2026/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
@@ -76,6 +71,11 @@ Events written:
   Entries: 0
   File: current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_february_16_2027.json
   URL: https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/
+- [current] Event: Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027
+  Date: Sun, Feb 28, at 6:00 PM
+  Entries: 155
+  File: current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json
+  URL: https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
 - [current] Event: Pokémon GO and Duolingo Timed Research
   Date: Thu, Dec 31, at 11:59 PM
   Entries: 18
@@ -86,18 +86,6 @@ Events written:
   Entries: 0
   File: current/minior_showers_geminids_2026.json
   URL: https://leekduck.com/events/minior-showers-geminids-2026/
-- [current] Event: Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027
-  Entries: 0
-  File: current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json
-  URL: https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
-- [current] Event: Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Kaohsiung 2027
-  Entries: 0
-  File: current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_kaohsiung_2027.json
-  URL: https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
-- [current] Event: Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Los Angeles 2027
-  Entries: 0
-  File: current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_los_angeles_2027.json
-  URL: https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
 - [upcoming] Raid Day: Clone Special Raid Day
   Date: Sat, Dec 19, at 11:59 PM
   Entries: 9
