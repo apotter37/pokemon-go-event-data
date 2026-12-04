@@ -3,10 +3,10 @@ Pokemon GO Event Builder Report
 Events kept after cleanup: 24
 Current events: 15
 Upcoming events: 9
-Official news items found: 8
+Official news items found: 9
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 607
+Matched entries: 613
 Unmatched candidates: 32
 No-match debug rows: 32
 
@@ -91,11 +91,11 @@ Events written:
   Entries: 9
   File: upcoming/clone_special_raid_day.json
   URL: https://leekduck.com/events/clone-special-raid-day-2026/
-- [upcoming] Event: Hatch Day December 2026
+- [upcoming] Event: Chingling Hatch Day
   Date: Sat, Dec 26, at 5:00 PM
-  Entries: 0
-  File: upcoming/hatch_day_december_2026.json
-  URL: https://leekduck.com/events/hatch-day-december-2026/
+  Entries: 4
+  File: upcoming/chingling_hatch_day.json
+  URL: https://leekduck.com/events/chingling-hatch-day-2026/
 - [upcoming] Raid Day: Raid Day February 2027
   Date: Sat, Feb 13, at 5:00 PM
   Entries: 0

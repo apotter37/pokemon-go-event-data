@@ -1,0 +1,72 @@
+{
+  "id": "chingling_hatch_day",
+  "title": "Chingling Hatch Day",
+  "status": "upcoming",
+  "category": "Event",
+  "date_text": "Sat, Dec 26, at 5:00 PM",
+  "source": "LeekDuck",
+  "source_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+  "generated_at": "2026-12-04 13:25:42",
+  "entries": [
+    {
+      "dex": 358,
+      "name": "Chimecho",
+      "uri": "file:///android_asset/Pokemon/Normal/Chimecho.png",
+      "label": "Eggs — Saturday — Normal",
+      "availability": "Egg",
+      "section": "Eggs",
+      "day": "Saturday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Chimecho"
+    },
+    {
+      "dex": 358,
+      "name": "Chimecho",
+      "uri": "file:///android_asset/Pokemon/Shiny/Chimecho_shiny.png",
+      "label": "Eggs — Saturday — Shiny",
+      "availability": "Egg",
+      "section": "Eggs",
+      "day": "Saturday",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Chimecho"
+    },
+    {
+      "dex": 433,
+      "name": "Chingling",
+      "uri": "file:///android_asset/Pokemon/Normal/Chingling.png",
+      "label": "Eggs — Saturday — Normal",
+      "availability": "Egg",
+      "section": "Eggs",
+      "day": "Saturday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Chingling Hatch Day Event Event Time Saturday, December 26, 2026, 11:00 AM — 5:00 PM Local Time Add to calendar ▾ Share Share this event Copy"
+    },
+    {
+      "dex": 433,
+      "name": "Chingling",
+      "uri": "file:///android_asset/Pokemon/Shiny/Chingling_shiny.png",
+      "label": "Eggs — Saturday — Shiny",
+      "availability": "Egg",
+      "section": "Eggs",
+      "day": "Saturday",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling! The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
+    }
+  ]
+}

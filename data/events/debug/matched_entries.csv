@@ -467,6 +467,12 @@ clone_special_raid_day,Clone Special Raid Day,Blastoise,False,Normal/Blastoise.p
 clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Armored Mewtwo
 clone_special_raid_day,Clone Special Raid Day,Mewtwo,False,Normal/Mewtwo.png,Raids — Sunday — Normal,Raid,Raids,Sunday,,Shiny Armored Mewtwo and Shiny Clone Pokemon will not be available during this event.
 clone_special_raid_day,Clone Special Raid Day,Mewtwo,True,Shiny/Mewtwo_shiny.png,Raids — Sunday — Shiny,Raid,Raids,Sunday,,Shiny Armored Mewtwo and Shiny Clone Pokemon will not be available during this event.
+chingling_hatch_day,Chingling Hatch Day,Chingling,False,Normal/Chingling.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,"Chingling Hatch Day Event Event Time Saturday, December 26, 2026, 11:00 AM — 5:00 PM Local Time Add to calendar ▾ Share Share this event Copy"
+chingling_hatch_day,Chingling Hatch Day,Chingling,False,Normal/Chingling.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,"Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling! The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
+chingling_hatch_day,Chingling Hatch Day,Chingling,True,Shiny/Chingling_shiny.png,Eggs — Saturday — Shiny,Egg,Eggs,Saturday,,"Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling! The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
+chingling_hatch_day,Chingling Hatch Day,Chimecho,False,Normal/Chimecho.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,Chimecho
+chingling_hatch_day,Chingling Hatch Day,Chimecho,True,Shiny/Chimecho_shiny.png,Eggs — Saturday — Shiny,Egg,Eggs,Saturday,,Chimecho
+chingling_hatch_day,Chingling Hatch Day,Chimecho,False,Normal/Chimecho.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,Chimecho
 december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Pawniard
 december_community_day_2026,December Community Day 2026,Bisharp,False,Normal/Bisharp.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Bisharp
 december_community_day_2026,December Community Day 2026,Kingambit,False,Normal/Kingambit.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Kingambit
