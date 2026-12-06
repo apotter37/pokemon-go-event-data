@@ -6,7 +6,7 @@
   "date_text": "Mon, Dec 7, at 8:00 PM",
   "source": "LeekDuck",
   "source_url": "https://leekduck.com/events/tropical-paradise-2026/",
-  "generated_at": "2026-12-05 20:23:03",
+  "generated_at": "2026-12-06 07:23:15",
   "entries": [
     {
       "dex": 80,
@@ -697,6 +697,36 @@
       "costume_hint": "",
       "form_hint": "",
       "source_text": "Slakoth"
+    },
+    {
+      "dex": 420,
+      "name": "Cherubi",
+      "uri": "file:///android_asset/Pokemon/Normal/Cherubi.png",
+      "label": "Raids — Normal",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Cherubi"
+    },
+    {
+      "dex": 420,
+      "name": "Cherubi",
+      "uri": "file:///android_asset/Pokemon/Shiny/Cherubi_shiny.png",
+      "label": "Raids — Shiny",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Cherubi"
     },
     {
       "dex": 592,
