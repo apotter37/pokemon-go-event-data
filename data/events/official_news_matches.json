@@ -42,6 +42,11 @@
     "official_matches": [
       {
         "source": "Official Pokémon GO",
+        "title": "Celebrate the start of 2027 with Pokemon GO's New Year's event!",
+        "url": "https://pokemongo.com/news/new-years-2027"
+      },
+      {
+        "source": "Official Pokémon GO",
         "title": "Unwrap festive encounters during Pokemon GO's Winter Holiday event!",
         "url": "https://pokemongo.com/news/winter-holiday-2026"
       },
@@ -156,7 +161,13 @@
       "id": "new_year_s_2027",
       "file": "current/new_year_s_2027.json"
     },
-    "official_matches": []
+    "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "Celebrate the start of 2027 with Pokemon GO's New Year's event!",
+        "url": "https://pokemongo.com/news/new-years-2027"
+      }
+    ]
   },
   {
     "event": {
@@ -212,7 +223,13 @@
       "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027",
       "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json"
     },
-    "official_matches": []
+    "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "Celebrate the start of 2027 with Pokemon GO's New Year's event!",
+        "url": "https://pokemongo.com/news/new-years-2027"
+      }
+    ]
   },
   {
     "event": {
