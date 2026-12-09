@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 23:30:03",
+  "generated_at": "2026-12-09 11:10:22",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -49,15 +49,6 @@
       "file": "current/winter_holiday_2026.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/winter-holiday-2026/"
-    },
-    {
-      "id": "tropical_paradise",
-      "title": "Tropical Paradise",
-      "category": "Event",
-      "date_text": "Mon, Dec 7, at 8:00 PM",
-      "file": "current/tropical_paradise.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/tropical-paradise-2026/"
     },
     {
       "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_26_2027",
