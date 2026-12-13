@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 05:48:05",
+  "generated_at": "2026-12-13 04:20:03",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -94,6 +94,15 @@
       "file": "current/minior_showers_perseids_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/minior-showers-perseids-2027/"
+    },
+    {
+      "id": "december_community_day_2026",
+      "title": "December Community Day 2026",
+      "category": "Community Day",
+      "date_text": "Sun, Dec 13, at 5:00 PM",
+      "file": "current/december_community_day_2026.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/december-communityday2026/"
     },
     {
       "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_february_16_2027",
@@ -204,15 +213,6 @@
       "file": "upcoming/super_mega_raid_day.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/super-mega-raid-day-january-2027/"
-    },
-    {
-      "id": "december_community_day_2026",
-      "title": "December Community Day 2026",
-      "category": "Community Day",
-      "date_text": "Sun, Dec 13, at 5:00 PM",
-      "file": "upcoming/december_community_day_2026.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/december-communityday2026/"
     }
   ]
 }

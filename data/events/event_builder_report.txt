@@ -1,8 +1,8 @@
 Pokemon GO Event Builder Report
 ========================================
 Events kept after cleanup: 23
-Current events: 14
-Upcoming events: 9
+Current events: 15
+Upcoming events: 8
 Official news items found: 10
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
@@ -61,6 +61,11 @@ Events written:
   Entries: 0
   File: current/minior_showers_perseids_2027.json
   URL: https://leekduck.com/events/minior-showers-perseids-2027/
+- [current] Community Day: December Community Day 2026
+  Date: Sun, Dec 13, at 5:00 PM
+  Entries: 134
+  File: current/december_community_day_2026.json
+  URL: https://leekduck.com/events/december-communityday2026/
 - [current] Event: Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (February 16, 2027)
   Date: Sun, Feb 21, at 8:00 PM
   Entries: 0
@@ -121,11 +126,6 @@ Events written:
   Entries: 0
   File: upcoming/super_mega_raid_day.json
   URL: https://leekduck.com/events/super-mega-raid-day-january-2027/
-- [upcoming] Community Day: December Community Day 2026
-  Date: Sun, Dec 13, at 5:00 PM
-  Entries: 134
-  File: upcoming/december_community_day_2026.json
-  URL: https://leekduck.com/events/december-communityday2026/
 
 Wrote index: data/events/events_index.json
 Wrote raw LeekDuck data: data/events/leekduck_events_raw.json
