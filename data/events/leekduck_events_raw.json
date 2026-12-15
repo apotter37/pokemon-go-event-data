@@ -69,12 +69,34 @@
     "source": "LeekDuck",
     "status": "current",
     "category": "Event",
+    "title": "Winter Marathon: Warming Up",
+    "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+    "date_text": "Mon, Jan 11, at 8:00 PM",
+    "raw_text": "Event Event Winter Marathon: Warming Up Ends: Mon, Jan 11, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "winter_marathon_warming_up",
+    "file": "current/winter_marathon_warming_up.json"
+  },
+  {
+    "source": "LeekDuck",
+    "status": "current",
+    "category": "Event",
     "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (January 12, 2027)",
     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
     "date_text": "Mon, Jan 18, at 8:00 PM",
     "raw_text": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (January 12, 2027) Ends: Mon, Jan 18, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
     "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_12_2027",
     "file": "current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_12_2027.json"
+  },
+  {
+    "source": "LeekDuck",
+    "status": "current",
+    "category": "Event",
+    "title": "Gone Fishing",
+    "url": "https://leekduck.com/events/gone-fishing-2027/",
+    "date_text": "Mon, Jan 25, at 8:00 PM",
+    "raw_text": "Event Event Gone Fishing Ends: Mon, Jan 25, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "gone_fishing",
+    "file": "current/gone_fishing.json"
   },
   {
     "source": "LeekDuck",
@@ -223,12 +245,12 @@
     "source": "LeekDuck",
     "status": "upcoming",
     "category": "Community Day",
-    "title": "January Community Day Classic",
+    "title": "Treecko Community Day Classic",
     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
     "date_text": "Sat, Jan 2, at 5:00 PM",
-    "raw_text": "Community Day Community Day January Community Day Classic Ends: Sat, Jan 2, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-    "id": "january_community_day_classic",
-    "file": "upcoming/january_community_day_classic.json"
+    "raw_text": "Community Day Community Day Treecko Community Day Classic Ends: Sat, Jan 2, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "treecko_community_day_classic",
+    "file": "upcoming/treecko_community_day_classic.json"
   },
   {
     "source": "LeekDuck",
