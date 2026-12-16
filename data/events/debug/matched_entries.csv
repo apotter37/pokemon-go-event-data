@@ -91,6 +91,9 @@ pokemon_champions_celebration_event_2026,Pokemon Champions Celebration Event 202
 pokemon_champions_celebration_event_2026,Pokemon Champions Celebration Event 2026,Absol,False,Normal/Absol.png,Raids — Day 2 — Normal,Raid,Raids,Day 2,,Absol Absol
 pokemon_champions_celebration_event_2026,Pokemon Champions Celebration Event 2026,Gible,False,Normal/Gible.png,Raids — Day 2 — Normal,Raid,Raids,Day 2,,Gible
 pokemon_champions_celebration_event_2026,Pokemon Champions Celebration Event 2026,Incineroar,False,Normal/Incineroar.png,Raids — Day 2 — Normal,Raid,Raids,Day 2,,Incineroar Incineroar
+holiday_gift_timed_research,Holiday Gift Timed Research,Delibird,False,Normal/Delibird.png,Timed Research — Friday — Normal,Research,Timed Research,Friday,,??? Holiday Delibird
+holiday_gift_timed_research,Holiday Gift Timed Research,Sudowoodo,False,Normal/Sudowoodo.png,Timed Research — Friday — Normal,Research,Timed Research,Friday,,??? Winter Attire Sudowoodo
+holiday_gift_timed_research,Holiday Gift Timed Research,Rolycoly,False,Normal/Rolycoly.png,Timed Research — Friday — Normal,Research,Timed Research,Friday,,REWARDS Rolycoly
 winter_holiday_2026,Winter Holiday 2026,Tangela,False,Normal/Tangela.png,Eggs — Day 2 — Normal,Egg,Eggs,Day 2,,Winter Attire Tangela
 winter_holiday_2026,Winter Holiday 2026,Tangela,True,Shiny/Tangela_shiny.png,Eggs — Day 2 — Shiny,Egg,Eggs,Day 2,,Winter Attire Tangela
 winter_holiday_2026,Winter Holiday 2026,Tangela,False,Normal/Tangela.png,Eggs — Day 2 — Normal,Egg,Eggs,Day 2,,Winter Attire Tangela
@@ -138,21 +141,72 @@ winter_holiday_2026,Winter Holiday 2026,Cetoddle,False,Normal/Cetoddle.png,Field
 winter_holiday_2026,Winter Holiday 2026,Swinub,False,Normal/Swinub.png,Field Research — Day 2 — Mega — Ribbon — Normal,Research,Field Research,Day 2,,"Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokemon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet."
 winter_holiday_2026,Winter Holiday 2026,Glalie,False,Mega/Glalie_mega.png,Field Research — Day 2 — Mega — Ribbon — Normal,Research,Field Research,Day 2,,"Event-themed Field Research offers encounters with Swinub, Delibird wearing a holiday ribbon, Cetoddle, and other event-themed Pokemon. Some tasks also award Glalie Mega Energy . Task details have not been announced yet."
 winter_holiday_2026,Winter Holiday 2026,Glalie,False,Mega/Glalie_mega.png,Field Research — Day 2 — Mega — Normal,Research,Field Research,Day 2,,??? REWARD ×? Glalie Mega Energy ×?
-winter_holiday_2026,Winter Holiday 2026,Rolycoly,False,Normal/Rolycoly.png,Bonuses — Day 2 — Normal,Bonus,Bonuses,Day 2,,Shiny Rolycoly Debut
-winter_holiday_2026,Winter Holiday 2026,Rolycoly,True,Shiny/Rolycoly_shiny.png,Bonuses — Day 2 — Shiny,Bonus,Bonuses,Day 2,,Shiny Rolycoly Debut
-winter_holiday_2026,Winter Holiday 2026,Rolycoly,False,Normal/Rolycoly.png,Bonuses — Day 2 — Normal,Bonus,Bonuses,Day 2,,Rolycoly
-winter_holiday_2026,Winter Holiday 2026,Carkol,False,Normal/Carkol.png,Bonuses — Day 2 — Normal,Bonus,Bonuses,Day 2,,Carkol
-winter_holiday_2026,Winter Holiday 2026,Coalossal,False,Normal/Coalossal.png,Bonuses — Day 2 — Normal,Bonus,Bonuses,Day 2,,Coalossal
-winter_holiday_2026,Winter Holiday 2026,Tangrowth,False,Normal/Tangrowth.png,Wild Encounters — Day 2 — Paldean — Normal,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Tangrowth,True,Shiny/Tangrowth_shiny.png,Wild Encounters — Day 2 — Paldean — Shiny,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Clodsire,False,Normal/Clodsire.png,Wild Encounters — Day 2 — Paldean — Normal,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Clodsire,True,Shiny/Clodsire_shiny.png,Wild Encounters — Day 2 — Paldean — Shiny,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Tangela,False,Normal/Tangela.png,Wild Encounters — Day 2 — Paldean — Normal,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Tangela,True,Shiny/Tangela_shiny.png,Wild Encounters — Day 2 — Paldean — Shiny,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Wooper,False,Paldean/Wooper_paldean.png,Wild Encounters — Day 2 — Paldean — Normal,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Wooper,True,Paldean/Shiny/Wooper_paldean_shiny.png,Wild Encounters — Day 2 — Paldean — Shiny,Wild,Wild Encounters,Day 2,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
-winter_holiday_2026,Winter Holiday 2026,Tangrowth,False,Normal/Tangrowth.png,Wild Encounters — Day 2 — Normal,Wild,Wild Encounters,Day 2,,Tangrowth Sweater
-winter_holiday_2026,Winter Holiday 2026,Stunfisk,False,Normal/Stunfisk.png,Wild Encounters — Day 2 — Normal,Wild,Wild Encounters,Day 2,,Stunfisk Cardigan
+winter_holiday_2026,Winter Holiday 2026,Glalie,False,Mega/Glalie_mega.png,Timed Research — Friday — Mega — Normal,Research,Timed Research,Friday,,Glalie Mega Energy
+winter_holiday_2026,Winter Holiday 2026,Rolycoly,False,Normal/Rolycoly.png,Bonuses — Friday — Normal,Bonus,Bonuses,Friday,,Shiny Rolycoly Debut
+winter_holiday_2026,Winter Holiday 2026,Rolycoly,True,Shiny/Rolycoly_shiny.png,Bonuses — Friday — Shiny,Bonus,Bonuses,Friday,,Shiny Rolycoly Debut
+winter_holiday_2026,Winter Holiday 2026,Rolycoly,False,Normal/Rolycoly.png,Bonuses — Friday — Normal,Bonus,Bonuses,Friday,,Rolycoly
+winter_holiday_2026,Winter Holiday 2026,Carkol,False,Normal/Carkol.png,Bonuses — Friday — Normal,Bonus,Bonuses,Friday,,Carkol
+winter_holiday_2026,Winter Holiday 2026,Coalossal,False,Normal/Coalossal.png,Bonuses — Friday — Normal,Bonus,Bonuses,Friday,,Coalossal
+winter_holiday_2026,Winter Holiday 2026,Tangrowth,False,Normal/Tangrowth.png,Wild Encounters — Friday — Paldean — Normal,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Tangrowth,True,Shiny/Tangrowth_shiny.png,Wild Encounters — Friday — Paldean — Shiny,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Clodsire,False,Normal/Clodsire.png,Wild Encounters — Friday — Paldean — Normal,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Clodsire,True,Shiny/Clodsire_shiny.png,Wild Encounters — Friday — Paldean — Shiny,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Tangela,False,Normal/Tangela.png,Wild Encounters — Friday — Paldean — Normal,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Tangela,True,Shiny/Tangela_shiny.png,Wild Encounters — Friday — Paldean — Shiny,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Wooper,False,Paldean/Wooper_paldean.png,Wild Encounters — Friday — Paldean — Normal,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Wooper,True,Paldean/Shiny/Wooper_paldean_shiny.png,Wild Encounters — Friday — Paldean — Shiny,Wild,Wild Encounters,Friday,,"The new holiday-attired Tangela, Tangrowth, Paldean Wooper, and Clodsire can also be Shiny. All announced raid Pokemon, the featured wild encounters, and the named Field Research encounters have a chance to be Shiny."
+winter_holiday_2026,Winter Holiday 2026,Tangrowth,False,Normal/Tangrowth.png,Wild Encounters — Friday — Normal,Wild,Wild Encounters,Friday,,Tangrowth Sweater
+winter_holiday_2026,Winter Holiday 2026,Stunfisk,False,Normal/Stunfisk.png,Wild Encounters — Friday — Normal,Wild,Wild Encounters,Friday,,Stunfisk Cardigan
+winter_marathon_warming_up,Winter Marathon: Warming Up,Pikachu,False,Costume/Pikachu_go_fest_2025_goggles_blue.png,Eggs — Normal,Egg,Eggs,,,"Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor. Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time ."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,False,Normal/Scraggy.png,Bonuses — Normal,Bonus,Bonuses,,,Boosted Shiny odds for Machop and Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,True,Shiny/Scraggy_shiny.png,Bonuses — Shiny,Bonus,Bonuses,,,Boosted Shiny odds for Machop and Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Machop,False,Normal/Machop.png,Bonuses — Normal,Bonus,Bonuses,,,Boosted Shiny odds for Machop and Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Machop,True,Shiny/Machop_shiny.png,Bonuses — Shiny,Bonus,Bonuses,,,Boosted Shiny odds for Machop and Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Eggs — Normal,Egg,Eggs,,,Shiny Clobbopus makes its Pokemon GO debut.
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,True,Shiny/Clobbopus_shiny.png,Eggs — Shiny,Egg,Eggs,,,Shiny Clobbopus makes its Pokemon GO debut.
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Eggs — Normal,Egg,Eggs,,,Clobbopus
+winter_marathon_warming_up,Winter Marathon: Warming Up,Mankey,False,Normal/Mankey.png,Eggs — Normal,Egg,Eggs,,,Mankey
+winter_marathon_warming_up,Winter Marathon: Warming Up,Mankey,True,Shiny/Mankey_shiny.png,Eggs — Shiny,Egg,Eggs,,,Mankey
+winter_marathon_warming_up,Winter Marathon: Warming Up,Mankey,False,Normal/Mankey.png,Eggs — Normal,Egg,Eggs,,,Mankey
+winter_marathon_warming_up,Winter Marathon: Warming Up,Machop,False,Normal/Machop.png,Eggs — Normal,Egg,Eggs,,,Machop
+winter_marathon_warming_up,Winter Marathon: Warming Up,Machop,True,Shiny/Machop_shiny.png,Eggs — Shiny,Egg,Eggs,,,Machop
+winter_marathon_warming_up,Winter Marathon: Warming Up,Machop,False,Normal/Machop.png,Eggs — Normal,Egg,Eggs,,,Machop
+winter_marathon_warming_up,Winter Marathon: Warming Up,Makuhita,False,Normal/Makuhita.png,Eggs — Normal,Egg,Eggs,,,Makuhita
+winter_marathon_warming_up,Winter Marathon: Warming Up,Makuhita,True,Shiny/Makuhita_shiny.png,Eggs — Shiny,Egg,Eggs,,,Makuhita
+winter_marathon_warming_up,Winter Marathon: Warming Up,Makuhita,False,Normal/Makuhita.png,Eggs — Normal,Egg,Eggs,,,Makuhita
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,False,Normal/Scraggy.png,Eggs — Normal,Egg,Eggs,,,Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,True,Shiny/Scraggy_shiny.png,Eggs — Shiny,Egg,Eggs,,,Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,False,Normal/Scraggy.png,Eggs — Normal,Egg,Eggs,,,Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Farfetch’d,False,Galarian/Farfetch'd_galarian.png,Eggs — Galarian — Normal,Egg,Eggs,,,Galarian Farfetch'd
+winter_marathon_warming_up,Winter Marathon: Warming Up,Farfetch’d,True,Galarian/Shiny/Farfetch'd_galarian_shiny.png,Eggs — Galarian — Shiny,Egg,Eggs,,,Galarian Farfetch'd
+winter_marathon_warming_up,Winter Marathon: Warming Up,Farfetch’d,False,Galarian/Farfetch'd_galarian.png,Eggs — Galarian — Normal,Egg,Eggs,,,Galarian Farfetch'd
+winter_marathon_warming_up,Winter Marathon: Warming Up,Tyrogue,False,Normal/Tyrogue.png,Eggs — Normal,Egg,Eggs,,,Tyrogue
+winter_marathon_warming_up,Winter Marathon: Warming Up,Tyrogue,True,Shiny/Tyrogue_shiny.png,Eggs — Shiny,Egg,Eggs,,,Tyrogue
+winter_marathon_warming_up,Winter Marathon: Warming Up,Tyrogue,False,Normal/Tyrogue.png,Eggs — Normal,Egg,Eggs,,,Tyrogue
+winter_marathon_warming_up,Winter Marathon: Warming Up,Riolu,False,Normal/Riolu.png,Eggs — Normal,Egg,Eggs,,,Riolu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Riolu,True,Shiny/Riolu_shiny.png,Eggs — Shiny,Egg,Eggs,,,Riolu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Riolu,False,Normal/Riolu.png,Eggs — Normal,Egg,Eggs,,,Riolu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,False,Normal/Scraggy.png,Field Research — Normal,Research,Field Research,,,Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Scraggy,True,Shiny/Scraggy_shiny.png,Field Research — Shiny,Research,Field Research,,,Scraggy
+winter_marathon_warming_up,Winter Marathon: Warming Up,Crabrawler,False,Normal/Crabrawler.png,Field Research — Normal,Research,Field Research,,,Crabrawler
+winter_marathon_warming_up,Winter Marathon: Warming Up,Crabrawler,True,Shiny/Crabrawler_shiny.png,Field Research — Shiny,Research,Field Research,,,Crabrawler
+winter_marathon_warming_up,Winter Marathon: Warming Up,Crabrawler,False,Normal/Crabrawler.png,Field Research — Normal,Research,Field Research,,,Crabrawler
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Field Research — Normal,Research,Field Research,,,Clobbopus
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,True,Shiny/Clobbopus_shiny.png,Field Research — Shiny,Research,Field Research,,,Clobbopus
+winter_marathon_warming_up,Winter Marathon: Warming Up,Flamigo,False,Normal/Flamigo.png,Field Research — Normal,Research,Field Research,,,Flamigo
+winter_marathon_warming_up,Winter Marathon: Warming Up,Flamigo,True,Shiny/Flamigo_shiny.png,Field Research — Shiny,Research,Field Research,,,Flamigo
+winter_marathon_warming_up,Winter Marathon: Warming Up,Flamigo,False,Normal/Flamigo.png,Field Research — Normal,Research,Field Research,,,Flamigo
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Field Research — Friday — Mega — Normal,Research,Field Research,Friday,,"From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Medicham,False,Mega/Medicham_mega.png,Field Research — Friday — Mega — Normal,Research,Field Research,Friday,,"From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Lopunny,False,Mega/Lopunny_mega.png,Field Research — Friday — Mega — Normal,Research,Field Research,Friday,,"From Friday, January 8, at 10:00 a.m. through Monday, January 11, at 8:00 p.m. local time , additional Field Research will reward Medicham Mega Energy, Lopunny Mega Energy, or encounters with Clobbopus."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Pikachu,False,Normal/Pikachu.png,Timed Research — Friday — Normal,Research,Timed Research,Friday,,"Timed Research rewards include 12,600 XP , 12,600 Stardust , 20 Rare Candy , 10 Rare Candy XL , and an encounter with Pikachu wearing a marathon visor."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Pikachu,False,Costume/Pikachu_marathon_visor.png,Timed Research — Friday — Marathon Visor — Normal,Research,Timed Research,Friday,,Marathon Visor Pikachu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Pikachu,True,Shiny/Pikachu_shiny.png,Timed Research — Friday — Marathon Visor — Shiny,Research,Timed Research,Friday,,Marathon Visor Pikachu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Pikachu,False,Costume/Pikachu_marathon_visor.png,Timed Research — Friday — Marathon Visor — Normal,Research,Timed Research,Friday,,Marathon Visor Pikachu
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Clobbopus is expected to be among the GO Pass encounters.
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,False,Normal/Clobbopus.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,"Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Clobbopus,True,Shiny/Clobbopus_shiny.png,Eggs — Saturday — Shiny,Egg,Eggs,Saturday,,"Shiny Clobbopus debuts in 5 km Eggs and Field Research, with GO Pass encounters also expected."
+winter_marathon_warming_up,Winter Marathon: Warming Up,Grapploct,False,Normal/Grapploct.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,Grapploct
 new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Field Research — Normal,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
 new_year_s_2027,New Year's 2027,Popplio,True,Shiny/Popplio_shiny.png,Field Research — Shiny,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
 new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Field Research — Normal,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
@@ -244,162 +298,6 @@ new_year_s_2027,New Year's 2027,Popplio,True,Shiny/Popplio_shiny.png,Timed Resea
 new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet."
 new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet."
 new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio. Task details have not been announced yet."
-december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Pawniard
-december_community_day_2026,December Community Day 2026,Bisharp,False,Normal/Bisharp.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Bisharp
-december_community_day_2026,December Community Day 2026,Kingambit,False,Normal/Kingambit.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Kingambit
-december_community_day_2026,December Community Day 2026,Vulpix,False,Normal/Vulpix.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,True,Shiny/Vulpix_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,False,Normal/Vulpix.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,False,Alolan/Vulpix_alolan.png,Incense — Saturday — Alolan — Normal,Incense,Incense,Saturday,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,True,Alolan/Shiny/Vulpix_alolan_shiny.png,Incense — Saturday — Alolan — Shiny,Incense,Incense,Saturday,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,False,Alolan/Vulpix_alolan.png,Incense — Saturday — Alolan — Normal,Incense,Incense,Saturday,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Grookey
-december_community_day_2026,December Community Day 2026,Grookey,True,Shiny/Grookey_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Grookey
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Grookey
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Scorbunny
-december_community_day_2026,December Community Day 2026,Scorbunny,True,Shiny/Scorbunny_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Scorbunny
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Scorbunny
-december_community_day_2026,December Community Day 2026,Lechonk,False,Normal/Lechonk.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Lechonk
-december_community_day_2026,December Community Day 2026,Lechonk,True,Shiny/Lechonk_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Lechonk
-december_community_day_2026,December Community Day 2026,Lechonk,False,Normal/Lechonk.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Lechonk
-december_community_day_2026,December Community Day 2026,Tinkatink,False,Normal/Tinkatink.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Tinkatink
-december_community_day_2026,December Community Day 2026,Tinkatink,True,Shiny/Tinkatink_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Tinkatink
-december_community_day_2026,December Community Day 2026,Tinkatink,False,Normal/Tinkatink.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Tinkatink
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,You might even encounter Piplup!
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Piplup
-december_community_day_2026,December Community Day 2026,Piplup,True,Shiny/Piplup_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,Piplup
-december_community_day_2026,December Community Day 2026,Zorua,False,Normal/Zorua.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Zorua
-december_community_day_2026,December Community Day 2026,Zorua,True,Shiny/Zorua_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Zorua
-december_community_day_2026,December Community Day 2026,Zorua,False,Normal/Zorua.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Zorua
-december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Pawniard
-december_community_day_2026,December Community Day 2026,Pawniard,True,Shiny/Pawniard_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Pawniard
-december_community_day_2026,December Community Day 2026,Sobble,False,Normal/Sobble.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Sobble
-december_community_day_2026,December Community Day 2026,Sobble,True,Shiny/Sobble_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Sobble
-december_community_day_2026,December Community Day 2026,Sobble,False,Normal/Sobble.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Sobble
-december_community_day_2026,December Community Day 2026,Nickit,False,Normal/Nickit.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Nickit
-december_community_day_2026,December Community Day 2026,Nickit,True,Shiny/Nickit_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Nickit
-december_community_day_2026,December Community Day 2026,Nickit,False,Normal/Nickit.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Nickit
-december_community_day_2026,December Community Day 2026,Frigibax,False,Normal/Frigibax.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Frigibax
-december_community_day_2026,December Community Day 2026,Frigibax,True,Shiny/Frigibax_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Frigibax
-december_community_day_2026,December Community Day 2026,Frigibax,False,Normal/Frigibax.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Frigibax
-december_community_day_2026,December Community Day 2026,Gible,False,Normal/Gible.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Gible
-december_community_day_2026,December Community Day 2026,Gible,True,Shiny/Gible_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Gible
-december_community_day_2026,December Community Day 2026,Gible,False,Normal/Gible.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Gible
-december_community_day_2026,December Community Day 2026,Deino,False,Normal/Deino.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Deino
-december_community_day_2026,December Community Day 2026,Deino,True,Shiny/Deino_shiny.png,Incense — Sunday — Shiny,Incense,Incense,Sunday,,Deino
-december_community_day_2026,December Community Day 2026,Deino,False,Normal/Deino.png,Incense — Sunday — Normal,Incense,Incense,Sunday,,Deino
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Special Research — Day 2 — Alolan — Normal,Research,Special Research,Day 2,,STEP 1 December Community Day 2026 (1/4) Catch 15 Pokemon Grookey Make 10 Nice Throws Vulpix Catch 30 Pokemon Alolan Vulpix Make 20 Nice Throws Scorbunny REWARDS Piplup ×2 ×2026
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Special Research — Day 2 — Alolan — Normal,Research,Special Research,Day 2,,STEP 1 December Community Day 2026 (1/4) Catch 15 Pokemon Grookey Make 10 Nice Throws Vulpix Catch 30 Pokemon Alolan Vulpix Make 20 Nice Throws Scorbunny REWARDS Piplup ×2 ×2026
-december_community_day_2026,December Community Day 2026,Vulpix,False,Alolan/Vulpix_alolan.png,Special Research — Day 2 — Alolan — Normal,Research,Special Research,Day 2,,STEP 1 December Community Day 2026 (1/4) Catch 15 Pokemon Grookey Make 10 Nice Throws Vulpix Catch 30 Pokemon Alolan Vulpix Make 20 Nice Throws Scorbunny REWARDS Piplup ×2 ×2026
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Special Research — Day 2 — Alolan — Normal,Research,Special Research,Day 2,,STEP 1 December Community Day 2026 (1/4) Catch 15 Pokemon Grookey Make 10 Nice Throws Vulpix Catch 30 Pokemon Alolan Vulpix Make 20 Nice Throws Scorbunny REWARDS Piplup ×2 ×2026
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,Catch 15 Pokemon Grookey
-december_community_day_2026,December Community Day 2026,Vulpix,False,Normal/Vulpix.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,Make 10 Nice Throws Vulpix
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,Make 20 Nice Throws Scorbunny
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,REWARDS Piplup ×2 ×2026
-december_community_day_2026,December Community Day 2026,Tinkatink,False,Normal/Tinkatink.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,December Community Day 2026 (2/4) Catch 15 Pokemon Tinkatink Make 10 Nice Throws Lechonk Catch 30 Pokemon Frigibax Make 20 Nice Throws Sobble
-december_community_day_2026,December Community Day 2026,Frigibax,False,Normal/Frigibax.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,December Community Day 2026 (2/4) Catch 15 Pokemon Tinkatink Make 10 Nice Throws Lechonk Catch 30 Pokemon Frigibax Make 20 Nice Throws Sobble
-december_community_day_2026,December Community Day 2026,Lechonk,False,Normal/Lechonk.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,December Community Day 2026 (2/4) Catch 15 Pokemon Tinkatink Make 10 Nice Throws Lechonk Catch 30 Pokemon Frigibax Make 20 Nice Throws Sobble
-december_community_day_2026,December Community Day 2026,Sobble,False,Normal/Sobble.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,December Community Day 2026 (2/4) Catch 15 Pokemon Tinkatink Make 10 Nice Throws Lechonk Catch 30 Pokemon Frigibax Make 20 Nice Throws Sobble
-december_community_day_2026,December Community Day 2026,Deino,False,Normal/Deino.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,Deino
-december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,STEP 3 December Community Day 2026 (3/4) Catch 15 Pokemon Nickit Make 10 Nice Throws Zorua Catch 30 Pokemon Pawniard REWARDS Gible ×2 ×2026
-december_community_day_2026,December Community Day 2026,Nickit,False,Normal/Nickit.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,STEP 3 December Community Day 2026 (3/4) Catch 15 Pokemon Nickit Make 10 Nice Throws Zorua Catch 30 Pokemon Pawniard REWARDS Gible ×2 ×2026
-december_community_day_2026,December Community Day 2026,Gible,False,Normal/Gible.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,STEP 3 December Community Day 2026 (3/4) Catch 15 Pokemon Nickit Make 10 Nice Throws Zorua Catch 30 Pokemon Pawniard REWARDS Gible ×2 ×2026
-december_community_day_2026,December Community Day 2026,Zorua,False,Normal/Zorua.png,Special Research — Day 2 — Normal,Research,Special Research,Day 2,,STEP 3 December Community Day 2026 (3/4) Catch 15 Pokemon Nickit Make 10 Nice Throws Zorua Catch 30 Pokemon Pawniard REWARDS Gible ×2 ×2026
-december_community_day_2026,December Community Day 2026,Vulpix,False,Normal/Vulpix.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,True,Shiny/Vulpix_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Vulpix
-december_community_day_2026,December Community Day 2026,Ninetales,False,Normal/Ninetales.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Ninetales
-december_community_day_2026,December Community Day 2026,Ninetales,True,Shiny/Ninetales_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Ninetales
-december_community_day_2026,December Community Day 2026,Ninetales,False,Normal/Ninetales.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Ninetales
-december_community_day_2026,December Community Day 2026,Vulpix,False,Alolan/Vulpix_alolan.png,Timed Research — Day 2 — Alolan — Normal,Research,Timed Research,Day 2,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Vulpix,True,Alolan/Shiny/Vulpix_alolan_shiny.png,Timed Research — Day 2 — Alolan — Shiny,Research,Timed Research,Day 2,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Ninetales,False,Alolan/Ninetales_alolan.png,Timed Research — Day 2 — Alolan — Normal,Research,Timed Research,Day 2,,Alolan Ninetales
-december_community_day_2026,December Community Day 2026,Ninetales,True,Alolan/Shiny/Ninetales_alolan_shiny.png,Timed Research — Day 2 — Alolan — Shiny,Research,Timed Research,Day 2,,Alolan Ninetales
-december_community_day_2026,December Community Day 2026,Ninetales,False,Alolan/Ninetales_alolan.png,Timed Research — Day 2 — Alolan — Normal,Research,Timed Research,Day 2,,Alolan Ninetales
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Grookey
-december_community_day_2026,December Community Day 2026,Thwackey,False,Normal/Thwackey.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Thwackey
-december_community_day_2026,December Community Day 2026,Rillaboom,False,Normal/Rillaboom.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Rillaboom
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Scorbunny
-december_community_day_2026,December Community Day 2026,Raboot,False,Normal/Raboot.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Raboot
-december_community_day_2026,December Community Day 2026,Cinderace,False,Normal/Cinderace.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Cinderace
-december_community_day_2026,December Community Day 2026,Lechonk,False,Normal/Lechonk.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Lechonk
-december_community_day_2026,December Community Day 2026,Oinkologne,False,Normal/Oinkologne.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Oinkologne
-december_community_day_2026,December Community Day 2026,Tinkatink,False,Normal/Tinkatink.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Tinkatink
-december_community_day_2026,December Community Day 2026,Tinkatuff,False,Normal/Tinkatuff.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Tinkatuff
-december_community_day_2026,December Community Day 2026,Tinkaton,False,Normal/Tinkaton.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Tinkaton
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Piplup
-december_community_day_2026,December Community Day 2026,Piplup,True,Shiny/Piplup_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Piplup
-december_community_day_2026,December Community Day 2026,Prinplup,False,Normal/Prinplup.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Prinplup
-december_community_day_2026,December Community Day 2026,Prinplup,True,Shiny/Prinplup_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Prinplup
-december_community_day_2026,December Community Day 2026,Prinplup,False,Normal/Prinplup.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Prinplup
-december_community_day_2026,December Community Day 2026,Empoleon,False,Normal/Empoleon.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Empoleon
-december_community_day_2026,December Community Day 2026,Empoleon,True,Shiny/Empoleon_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Empoleon
-december_community_day_2026,December Community Day 2026,Empoleon,False,Normal/Empoleon.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Empoleon
-december_community_day_2026,December Community Day 2026,Zorua,False,Normal/Zorua.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Zorua
-december_community_day_2026,December Community Day 2026,Zoroark,False,Normal/Zoroark.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Zoroark
-december_community_day_2026,December Community Day 2026,Pawniard,False,Normal/Pawniard.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Pawniard
-december_community_day_2026,December Community Day 2026,Pawniard,True,Shiny/Pawniard_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Pawniard
-december_community_day_2026,December Community Day 2026,Bisharp,False,Normal/Bisharp.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Bisharp
-december_community_day_2026,December Community Day 2026,Bisharp,True,Shiny/Bisharp_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Bisharp
-december_community_day_2026,December Community Day 2026,Kingambit,False,Normal/Kingambit.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Kingambit
-december_community_day_2026,December Community Day 2026,Sobble,False,Normal/Sobble.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Sobble
-december_community_day_2026,December Community Day 2026,Drizzile,False,Normal/Drizzile.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Drizzile
-december_community_day_2026,December Community Day 2026,Inteleon,False,Normal/Inteleon.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Inteleon
-december_community_day_2026,December Community Day 2026,Nickit,False,Normal/Nickit.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Nickit
-december_community_day_2026,December Community Day 2026,Thievul,False,Normal/Thievul.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Thievul
-december_community_day_2026,December Community Day 2026,Frigibax,False,Normal/Frigibax.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Frigibax
-december_community_day_2026,December Community Day 2026,Arctibax,False,Normal/Arctibax.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Arctibax
-december_community_day_2026,December Community Day 2026,Baxcalibur,False,Normal/Baxcalibur.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Baxcalibur
-december_community_day_2026,December Community Day 2026,Gible,False,Normal/Gible.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Gible
-december_community_day_2026,December Community Day 2026,Gible,True,Shiny/Gible_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Gible
-december_community_day_2026,December Community Day 2026,Gabite,False,Normal/Gabite.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Gabite
-december_community_day_2026,December Community Day 2026,Gabite,True,Shiny/Gabite_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Gabite
-december_community_day_2026,December Community Day 2026,Gabite,False,Normal/Gabite.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Gabite
-december_community_day_2026,December Community Day 2026,Garchomp,False,Normal/Garchomp.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Garchomp
-december_community_day_2026,December Community Day 2026,Garchomp,True,Shiny/Garchomp_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Garchomp
-december_community_day_2026,December Community Day 2026,Garchomp,False,Normal/Garchomp.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Garchomp
-december_community_day_2026,December Community Day 2026,Deino,False,Normal/Deino.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Deino
-december_community_day_2026,December Community Day 2026,Deino,True,Shiny/Deino_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Deino
-december_community_day_2026,December Community Day 2026,Zweilous,False,Normal/Zweilous.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Zweilous
-december_community_day_2026,December Community Day 2026,Zweilous,True,Shiny/Zweilous_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Zweilous
-december_community_day_2026,December Community Day 2026,Zweilous,False,Normal/Zweilous.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Zweilous
-december_community_day_2026,December Community Day 2026,Hydreigon,False,Normal/Hydreigon.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Hydreigon
-december_community_day_2026,December Community Day 2026,Hydreigon,True,Shiny/Hydreigon_shiny.png,Timed Research — Day 2 — Shiny,Research,Timed Research,Day 2,,Hydreigon
-december_community_day_2026,December Community Day 2026,Hydreigon,False,Normal/Hydreigon.png,Timed Research — Day 2 — Normal,Research,Timed Research,Day 2,,Hydreigon
-december_community_day_2026,December Community Day 2026,Ninetales,False,Normal/Ninetales.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Ninetales
-december_community_day_2026,December Community Day 2026,Vulpix,False,Normal/Vulpix.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Vulpix
-december_community_day_2026,December Community Day 2026,Ninetales,False,Alolan/Ninetales_alolan.png,Timed Research — Saturday — Alolan — Normal,Research,Timed Research,Saturday,,Alolan Ninetales
-december_community_day_2026,December Community Day 2026,Vulpix,False,Alolan/Vulpix_alolan.png,Timed Research — Saturday — Alolan — Normal,Research,Timed Research,Saturday,,Alolan Vulpix
-december_community_day_2026,December Community Day 2026,Empoleon,False,Normal/Empoleon.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Empoleon
-december_community_day_2026,December Community Day 2026,Piplup,False,Normal/Piplup.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Piplup
-december_community_day_2026,December Community Day 2026,Prinplup,False,Normal/Prinplup.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Prinplup
-december_community_day_2026,December Community Day 2026,Garchomp,False,Normal/Garchomp.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Garchomp
-december_community_day_2026,December Community Day 2026,Gible,False,Normal/Gible.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Gible
-december_community_day_2026,December Community Day 2026,Gabite,False,Normal/Gabite.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Gabite
-december_community_day_2026,December Community Day 2026,Zoroark,False,Normal/Zoroark.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Zoroark
-december_community_day_2026,December Community Day 2026,Zorua,False,Normal/Zorua.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Zorua
-december_community_day_2026,December Community Day 2026,Hydreigon,False,Normal/Hydreigon.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Hydreigon
-december_community_day_2026,December Community Day 2026,Deino,False,Normal/Deino.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Deino
-december_community_day_2026,December Community Day 2026,Zweilous,False,Normal/Zweilous.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Zweilous
-december_community_day_2026,December Community Day 2026,Rillaboom,False,Normal/Rillaboom.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Rillaboom
-december_community_day_2026,December Community Day 2026,Grookey,False,Normal/Grookey.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Grookey
-december_community_day_2026,December Community Day 2026,Thwackey,False,Normal/Thwackey.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Thwackey
-december_community_day_2026,December Community Day 2026,Cinderace,False,Normal/Cinderace.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Cinderace
-december_community_day_2026,December Community Day 2026,Scorbunny,False,Normal/Scorbunny.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Scorbunny
-december_community_day_2026,December Community Day 2026,Raboot,False,Normal/Raboot.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Raboot
-december_community_day_2026,December Community Day 2026,Inteleon,False,Normal/Inteleon.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Inteleon
-december_community_day_2026,December Community Day 2026,Sobble,False,Normal/Sobble.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Sobble
-december_community_day_2026,December Community Day 2026,Drizzile,False,Normal/Drizzile.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Drizzile
-december_community_day_2026,December Community Day 2026,Thievul,False,Normal/Thievul.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Thievul
-december_community_day_2026,December Community Day 2026,Nickit,False,Normal/Nickit.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Nickit
-december_community_day_2026,December Community Day 2026,Oinkologne,False,Normal/Oinkologne.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Oinkologne
-december_community_day_2026,December Community Day 2026,Lechonk,False,Normal/Lechonk.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Lechonk
-december_community_day_2026,December Community Day 2026,Tinkaton,False,Normal/Tinkaton.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Tinkaton
-december_community_day_2026,December Community Day 2026,Tinkatink,False,Normal/Tinkatink.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Tinkatink
-december_community_day_2026,December Community Day 2026,Tinkatuff,False,Normal/Tinkatuff.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Tinkatuff
-december_community_day_2026,December Community Day 2026,Kingambit,False,Normal/Kingambit.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Kingambit
-december_community_day_2026,December Community Day 2026,Baxcalibur,False,Normal/Baxcalibur.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Baxcalibur
-december_community_day_2026,December Community Day 2026,Frigibax,False,Normal/Frigibax.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Frigibax
-december_community_day_2026,December Community Day 2026,Arctibax,False,Normal/Arctibax.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Arctibax
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_new_year.png,Raids — Day 1 — Costume — Normal,Raid,Raids,Day 1,,Four New Costumed Pikachu
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_2023.png,Raids — Day 1 — Cap — Normal,Raid,Raids,Day 1,,"Pikachu wearing costumes inspired by Elio and Selene will appear: Elio's cap, Selene's beanie, Elio's hat, and Selene's hat. All four appear in one-star raids on both event days."
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_2023.png,Raids — Day 1 — Cap — Normal,Raid,Raids,Day 1,,Pikachu wearing Elio's cap
@@ -662,6 +560,27 @@ chingling_hatch_day,Chingling Hatch Day,Chingling,True,Shiny/Chingling_shiny.png
 chingling_hatch_day,Chingling Hatch Day,Chimecho,False,Normal/Chimecho.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,Chimecho
 chingling_hatch_day,Chingling Hatch Day,Chimecho,True,Shiny/Chimecho_shiny.png,Eggs — Saturday — Shiny,Egg,Eggs,Saturday,,Chimecho
 chingling_hatch_day,Chingling Hatch Day,Chimecho,False,Normal/Chimecho.png,Eggs — Saturday — Normal,Egg,Eggs,Saturday,,Chimecho
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Community Day — Saturday — Normal,Event,Community Day,Saturday,,"Charcadet Community Day Community Day Event Time Saturday, January 16, 2027, 2:00 PM — 5:00 PM Local Time Add to calendar ▾ Share Share this event Copy"
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Lure Encounters — Saturday — Normal,Lure,Lure Encounters,Saturday,,"Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background."
+charcadet_community_day,Charcadet Community Day,Charcadet,True,Shiny/Charcadet_shiny.png,Lure Encounters — Saturday — Shiny,Lure,Lure Encounters,Saturday,,"Between 2:00 p.m. and 9:00 p.m. local time , regular Lure Modules are much more likely to attract Charcadet. These Charcadet have an increased chance of being Shiny and may have a Special Background."
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Check in at a Community Ambassador meetup to unlock Timed Research that rewards Charcadet encounters with a Special Background and premium items. Find a nearby meetup on the Pokemon GO event map .
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Timed Research — Saturday — Normal,Wild,Timed Research,Saturday,,Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.
+charcadet_community_day,Charcadet Community Day,Charcadet,True,Shiny/Charcadet_shiny.png,Timed Research — Saturday — Shiny,Wild,Timed Research,Saturday,,Charcadet will appear more often in the wild. You may encounter a Shiny Charcadet or one with a Special Background.
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Timed Research — Saturday — Normal,Research,Timed Research,Saturday,,Charcadet
+charcadet_community_day,Charcadet Community Day,Charcadet,True,Shiny/Charcadet_shiny.png,Timed Research — Saturday — Shiny,Research,Timed Research,Saturday,,Charcadet
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Field Research — Saturday — Normal,Research,Field Research,Saturday,,"Catch Charcadet to earn rewards such as Stardust, Ultra Balls, and Charcadet encounters. Some tasks may reward a Charcadet encounter with a Special Background."
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Special Research — Saturday — Normal,Research,Special Research,Saturday,,"The Special Research ticket costs US$1.99 or the equivalent in your local currency. Rewards include three Charcadet encounters with a Special Background, additional Charcadet encounters, one Premium Battle Pass, and one Rare Candy XL."
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Charcadet Community Day (1/3)
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Charcadet,True,Shiny/Charcadet_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Armarouge,False,Normal/Armarouge.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Armarouge,True,Shiny/Armarouge_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Ceruledge,False,Normal/Ceruledge.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Ceruledge,True,Shiny/Ceruledge_shiny.png,Incense — Saturday — Shiny,Incense,Incense,Saturday,,You'll have an increased chance of encountering Shiny Charcadet during the event. Shiny Charcadet can evolve into Shiny Armarouge or Shiny Ceruledge.
+charcadet_community_day,Charcadet Community Day,Armarouge,False,Normal/Armarouge.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Armarouge
+charcadet_community_day,Charcadet Community Day,Ceruledge,False,Normal/Ceruledge.png,Incense — Saturday — Normal,Incense,Incense,Saturday,,Ceruledge
+charcadet_community_day,Charcadet Community Day,Charcadet,False,Normal/Charcadet.png,Wild Encounters — Saturday — Normal,Wild,Wild Encounters,Saturday,,Charcadet will appear more frequently in the wild.
+charcadet_community_day,Charcadet Community Day,Charcadet,True,Shiny/Charcadet_shiny.png,Wild Encounters — Saturday — Shiny,Wild,Wild Encounters,Saturday,,Charcadet will appear more frequently in the wild.
 treecko_community_day_classic,Treecko Community Day Classic,Treecko,False,Normal/Treecko.png,Community Day — Saturday — Normal,Event,Community Day,Saturday,,"Treecko Community Day Classic Community Day Event Time Saturday, January 2, 2027, 2:00 PM — 5:00 PM Local Time Add to calendar ▾ Share Share this event Copy"
 treecko_community_day_classic,Treecko Community Day Classic,Treecko,False,Normal/Treecko.png,Lure Encounters — Saturday — Normal,Lure,Lure Encounters,Saturday,,"From 2:00 p.m. to 9:00 p.m. local time , Treecko will be much more likely to appear at PokeStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background."
 treecko_community_day_classic,Treecko Community Day Classic,Treecko,True,Shiny/Treecko_shiny.png,Lure Encounters — Saturday — Shiny,Lure,Lure Encounters,Saturday,,"From 2:00 p.m. to 9:00 p.m. local time , Treecko will be much more likely to appear at PokeStops with active regular Lure Modules. Treecko attracted by these Lures have an increased chance of being Shiny and may have a Special Background."

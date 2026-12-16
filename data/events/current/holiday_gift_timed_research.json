@@ -1,0 +1,57 @@
+{
+  "id": "holiday_gift_timed_research",
+  "title": "Holiday Gift Timed Research",
+  "status": "current",
+  "category": "Event",
+  "date_text": "Mon, Dec 28, at 8:00 PM",
+  "source": "LeekDuck",
+  "source_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+  "generated_at": "2026-12-16 05:53:34",
+  "entries": [
+    {
+      "dex": 185,
+      "name": "Sudowoodo",
+      "uri": "file:///android_asset/Pokemon/Normal/Sudowoodo.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "??? Winter Attire Sudowoodo"
+    },
+    {
+      "dex": 225,
+      "name": "Delibird",
+      "uri": "file:///android_asset/Pokemon/Normal/Delibird.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "??? Holiday Delibird"
+    },
+    {
+      "dex": 837,
+      "name": "Rolycoly",
+      "uri": "file:///android_asset/Pokemon/Normal/Rolycoly.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "REWARDS Rolycoly"
+    }
+  ]
+}

@@ -86,6 +86,20 @@
       "source": "LeekDuck",
       "status": "current",
       "category": "Event",
+      "title": "Holiday Gift Timed Research",
+      "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "date_text": "Mon, Dec 28, at 8:00 PM",
+      "raw_text": "Timed Research Timed Research Holiday Gift Timed Research Ends: Mon, Dec 28, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "holiday_gift_timed_research",
+      "file": "current/holiday_gift_timed_research.json"
+    },
+    "official_matches": []
+  },
+  {
+    "event": {
+      "source": "LeekDuck",
+      "status": "current",
+      "category": "Event",
       "title": "Winter Holiday 2026",
       "url": "https://leekduck.com/events/winter-holiday-2026/",
       "date_text": "Mon, Dec 28, at 8:00 PM",
@@ -114,6 +128,11 @@
       "file": "current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_26_2027.json"
     },
     "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "January 2027 Community Day: Charcadet",
+        "url": "https://pokemongo.com/news/communityday-january-2027-charcadet"
+      },
       {
         "source": "Official Pokémon GO",
         "title": "January 2027 Community Day Classic: Treecko",
@@ -148,6 +167,11 @@
       "file": "current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_12_2027.json"
     },
     "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "January 2027 Community Day: Charcadet",
+        "url": "https://pokemongo.com/news/communityday-january-2027-charcadet"
+      },
       {
         "source": "Official Pokémon GO",
         "title": "January 2027 Community Day Classic: Treecko",
@@ -221,26 +245,6 @@
     "event": {
       "source": "LeekDuck",
       "status": "current",
-      "category": "Community Day",
-      "title": "December Community Day 2026",
-      "url": "https://leekduck.com/events/december-communityday2026/",
-      "date_text": "Sun, Dec 13, at 5:00 PM",
-      "raw_text": "Community Day Community Day December Community Day 2026 Ends: Sun, Dec 13, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "december_community_day_2026",
-      "file": "current/december_community_day_2026.json"
-    },
-    "official_matches": [
-      {
-        "source": "Official Pokémon GO",
-        "title": "Celebrate the year with every Pokemon from Community Days in 2026!",
-        "url": "https://pokemongo.com/news/community-day-december-2026"
-      }
-    ]
-  },
-  {
-    "event": {
-      "source": "LeekDuck",
-      "status": "current",
       "category": "Event",
       "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (February 16, 2027)",
       "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
@@ -270,6 +274,20 @@
         "url": "https://pokemongo.com/news/new-years-2027"
       }
     ]
+  },
+  {
+    "event": {
+      "source": "LeekDuck",
+      "status": "current",
+      "category": "Event",
+      "title": "Timed Research Earn XP Every Day",
+      "url": "https://leekduck.com/events/earn-xp-every-day/",
+      "date_text": "Sun, Jan 3, at 10:00 AM",
+      "raw_text": "Timed Research Timed Research Earn XP Every Day Ends: Sun, Jan 3, at 10:00 AM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "timed_research_earn_xp_every_day",
+      "file": "current/timed_research_earn_xp_every_day.json"
+    },
+    "official_matches": []
   },
   {
     "event": {
@@ -372,18 +390,18 @@
       "source": "LeekDuck",
       "status": "upcoming",
       "category": "Community Day",
-      "title": "January Community Day",
+      "title": "Charcadet Community Day",
       "url": "https://leekduck.com/events/january-communityday2027/",
       "date_text": "Sat, Jan 16, at 5:00 PM",
-      "raw_text": "Community Day Community Day January Community Day Ends: Sat, Jan 16, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "january_community_day",
-      "file": "upcoming/january_community_day.json"
+      "raw_text": "Community Day Community Day Charcadet Community Day Ends: Sat, Jan 16, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "charcadet_community_day",
+      "file": "upcoming/charcadet_community_day.json"
     },
     "official_matches": [
       {
         "source": "Official Pokémon GO",
-        "title": "January 2027 Community Day Classic: Treecko",
-        "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
+        "title": "January 2027 Community Day: Charcadet",
+        "url": "https://pokemongo.com/news/communityday-january-2027-charcadet"
       }
     ]
   },

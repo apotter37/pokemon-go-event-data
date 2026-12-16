@@ -47,6 +47,17 @@
     "source": "LeekDuck",
     "status": "current",
     "category": "Event",
+    "title": "Holiday Gift Timed Research",
+    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+    "date_text": "Mon, Dec 28, at 8:00 PM",
+    "raw_text": "Timed Research Timed Research Holiday Gift Timed Research Ends: Mon, Dec 28, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "holiday_gift_timed_research",
+    "file": "current/holiday_gift_timed_research.json"
+  },
+  {
+    "source": "LeekDuck",
+    "status": "current",
+    "category": "Event",
     "title": "Winter Holiday 2026",
     "url": "https://leekduck.com/events/winter-holiday-2026/",
     "date_text": "Mon, Dec 28, at 8:00 PM",
@@ -134,17 +145,6 @@
   {
     "source": "LeekDuck",
     "status": "current",
-    "category": "Community Day",
-    "title": "December Community Day 2026",
-    "url": "https://leekduck.com/events/december-communityday2026/",
-    "date_text": "Sun, Dec 13, at 5:00 PM",
-    "raw_text": "Community Day Community Day December Community Day 2026 Ends: Sun, Dec 13, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-    "id": "december_community_day_2026",
-    "file": "current/december_community_day_2026.json"
-  },
-  {
-    "source": "LeekDuck",
-    "status": "current",
     "category": "Event",
     "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (February 16, 2027)",
     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
@@ -163,6 +163,17 @@
     "raw_text": "Pokemon GO Tour Pokemon GO Tour Pokemon GO Tour: Alola - Global 2027 Ends: Sun, Feb 28, at 6:00 PM Local Time Ends: 0 days 0 hours 0 min",
     "id": "pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027",
     "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json"
+  },
+  {
+    "source": "LeekDuck",
+    "status": "current",
+    "category": "Event",
+    "title": "Timed Research Earn XP Every Day",
+    "url": "https://leekduck.com/events/earn-xp-every-day/",
+    "date_text": "Sun, Jan 3, at 10:00 AM",
+    "raw_text": "Timed Research Timed Research Earn XP Every Day Ends: Sun, Jan 3, at 10:00 AM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "timed_research_earn_xp_every_day",
+    "file": "current/timed_research_earn_xp_every_day.json"
   },
   {
     "source": "LeekDuck",
@@ -234,12 +245,12 @@
     "source": "LeekDuck",
     "status": "upcoming",
     "category": "Community Day",
-    "title": "January Community Day",
+    "title": "Charcadet Community Day",
     "url": "https://leekduck.com/events/january-communityday2027/",
     "date_text": "Sat, Jan 16, at 5:00 PM",
-    "raw_text": "Community Day Community Day January Community Day Ends: Sat, Jan 16, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-    "id": "january_community_day",
-    "file": "upcoming/january_community_day.json"
+    "raw_text": "Community Day Community Day Charcadet Community Day Ends: Sat, Jan 16, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
+    "id": "charcadet_community_day",
+    "file": "upcoming/charcadet_community_day.json"
   },
   {
     "source": "LeekDuck",

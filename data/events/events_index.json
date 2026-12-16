@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:00:27",
+  "generated_at": "2026-12-16 05:54:05",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -40,6 +40,15 @@
       "file": "current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_december_15_2026.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
+    },
+    {
+      "id": "holiday_gift_timed_research",
+      "title": "Holiday Gift Timed Research",
+      "category": "Event",
+      "date_text": "Mon, Dec 28, at 8:00 PM",
+      "file": "current/holiday_gift_timed_research.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/holiday-gift-timed-research/"
     },
     {
       "id": "winter_holiday_2026",
@@ -114,15 +123,6 @@
       "source_url": "https://leekduck.com/events/minior-showers-perseids-2027/"
     },
     {
-      "id": "december_community_day_2026",
-      "title": "December Community Day 2026",
-      "category": "Community Day",
-      "date_text": "Sun, Dec 13, at 5:00 PM",
-      "file": "current/december_community_day_2026.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/december-communityday2026/"
-    },
-    {
       "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_february_16_2027",
       "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (February 16, 2027)",
       "category": "Event",
@@ -139,6 +139,15 @@
       "file": "current/pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
+    },
+    {
+      "id": "timed_research_earn_xp_every_day",
+      "title": "Timed Research Earn XP Every Day",
+      "category": "Event",
+      "date_text": "Sun, Jan 3, at 10:00 AM",
+      "file": "current/timed_research_earn_xp_every_day.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/earn-xp-every-day/"
     },
     {
       "id": "pokemon_go_and_duolingo_timed_research",
@@ -197,11 +206,11 @@
       "source_url": "https://leekduck.com/events/february-communityday2027/"
     },
     {
-      "id": "january_community_day",
-      "title": "January Community Day",
+      "id": "charcadet_community_day",
+      "title": "Charcadet Community Day",
       "category": "Community Day",
       "date_text": "Sat, Jan 16, at 5:00 PM",
-      "file": "upcoming/january_community_day.json",
+      "file": "upcoming/charcadet_community_day.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/january-communityday2027/"
     },
