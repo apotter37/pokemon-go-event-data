@@ -1,12 +1,12 @@
 Pokemon GO Event Builder Report
 ========================================
-Events kept after cleanup: 26
-Current events: 18
+Events kept after cleanup: 25
+Current events: 17
 Upcoming events: 8
 Official news items found: 12
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 600
+Matched entries: 512
 Unmatched candidates: 32
 No-match debug rows: 32
 
@@ -21,11 +21,6 @@ Events written:
   Entries: 0
   File: current/minior_showers_southern_delta_aquariids_2027.json
   URL: https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/
-- [current] Event: Pokemon Champions Celebration Event 2026
-  Date: Mon, Dec 14, at 8:00 PM
-  Entries: 62
-  File: current/pokemon_champions_celebration_event_2026.json
-  URL: https://leekduck.com/events/pokemon-champions-celebration-event-2026/
 - [current] Event: Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (December 15, 2026)
   Date: Mon, Dec 21, at 8:00 PM
   Entries: 0
