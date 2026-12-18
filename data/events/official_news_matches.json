@@ -394,14 +394,14 @@
       "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
       "date_text": "Sat, Jan 30, at 5:00 PM",
       "raw_text": "Raid Day Raid Day Super Mega Raid Day Ends: Sat, Jan 30, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "super_mega_raid_day_2",
-      "file": "upcoming/super_mega_raid_day_2.json"
+      "id": "super_mega_raid_day",
+      "file": "upcoming/super_mega_raid_day.json"
     },
     "official_matches": [
       {
         "source": "Official Pokémon GO",
-        "title": "Dance under the moonlight during Clefable Super Mega Raid Day!",
-        "url": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026"
+        "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
+        "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027"
       }
     ]
   },
@@ -410,18 +410,18 @@
       "source": "LeekDuck",
       "status": "upcoming",
       "category": "Raid Day",
-      "title": "Super Mega Raid Day",
-      "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+      "title": "Froslass Super Mega Raid Day",
+      "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
       "date_text": "Sat, Jan 9, at 5:00 PM",
-      "raw_text": "Raid Day Raid Day Super Mega Raid Day Ends: Sat, Jan 9, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "super_mega_raid_day",
-      "file": "upcoming/super_mega_raid_day.json"
+      "raw_text": "Raid Day Raid Day Froslass Super Mega Raid Day Ends: Sat, Jan 9, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "froslass_super_mega_raid_day",
+      "file": "upcoming/froslass_super_mega_raid_day.json"
     },
     "official_matches": [
       {
         "source": "Official Pokémon GO",
-        "title": "Dance under the moonlight during Clefable Super Mega Raid Day!",
-        "url": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026"
+        "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
+        "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027"
       }
     ]
   }

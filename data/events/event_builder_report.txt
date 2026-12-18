@@ -6,7 +6,7 @@ Upcoming events: 8
 Official news items found: 12
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 512
+Matched entries: 527
 Unmatched candidates: 32
 No-match debug rows: 32
 
@@ -129,13 +129,13 @@ Events written:
 - [upcoming] Raid Day: Super Mega Raid Day
   Date: Sat, Jan 30, at 5:00 PM
   Entries: 0
-  File: upcoming/super_mega_raid_day_2.json
-  URL: https://leekduck.com/events/super-mega-raid-day-january-30-2027/
-- [upcoming] Raid Day: Super Mega Raid Day
-  Date: Sat, Jan 9, at 5:00 PM
-  Entries: 0
   File: upcoming/super_mega_raid_day.json
-  URL: https://leekduck.com/events/super-mega-raid-day-january-2027/
+  URL: https://leekduck.com/events/super-mega-raid-day-january-30-2027/
+- [upcoming] Raid Day: Froslass Super Mega Raid Day
+  Date: Sat, Jan 9, at 5:00 PM
+  Entries: 12
+  File: upcoming/froslass_super_mega_raid_day.json
+  URL: https://leekduck.com/events/froslass-super-mega-raid-day-2027/
 
 Wrote index: data/events/events_index.json
 Wrote raw LeekDuck data: data/events/leekduck_events_raw.json

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 17:53:47",
+  "generated_at": "2026-12-18 05:11:00",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -215,22 +215,22 @@
       "source_url": "https://leekduck.com/events/january-communitydayclassic2027/"
     },
     {
-      "id": "super_mega_raid_day_2",
+      "id": "super_mega_raid_day",
       "title": "Super Mega Raid Day",
       "category": "Raid Day",
       "date_text": "Sat, Jan 30, at 5:00 PM",
-      "file": "upcoming/super_mega_raid_day_2.json",
+      "file": "upcoming/super_mega_raid_day.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/"
     },
     {
-      "id": "super_mega_raid_day",
-      "title": "Super Mega Raid Day",
+      "id": "froslass_super_mega_raid_day",
+      "title": "Froslass Super Mega Raid Day",
       "category": "Raid Day",
       "date_text": "Sat, Jan 9, at 5:00 PM",
-      "file": "upcoming/super_mega_raid_day.json",
+      "file": "upcoming/froslass_super_mega_raid_day.json",
       "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/super-mega-raid-day-january-2027/"
+      "source_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/"
     }
   ]
 }
