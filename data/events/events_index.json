@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 17:40:51",
+  "generated_at": "2026-12-19 05:00:39",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -96,6 +96,15 @@
       "source_url": "https://leekduck.com/events/new-years-2027/"
     },
     {
+      "id": "clone_special_raid_day",
+      "title": "Clone Special Raid Day",
+      "category": "Raid Day",
+      "date_text": "Sat, Dec 19, at 11:59 PM",
+      "file": "current/clone_special_raid_day.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/clone-special-raid-day-2026/"
+    },
+    {
       "id": "minior_showers_eta_aquariids_2027",
       "title": "Minior Showers: Eta Aquariids 2027",
       "category": "Event",
@@ -148,27 +157,9 @@
       "file": "current/pokemon_go_and_duolingo_timed_research.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/duolingo-timed-research-2026/"
-    },
-    {
-      "id": "minior_showers_geminids_2026",
-      "title": "Minior Showers: Geminids 2026",
-      "category": "Event",
-      "date_text": "Wed, Dec 16, at 11:59 PM",
-      "file": "current/minior_showers_geminids_2026.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/minior-showers-geminids-2026/"
     }
   ],
   "upcoming": [
-    {
-      "id": "clone_special_raid_day",
-      "title": "Clone Special Raid Day",
-      "category": "Raid Day",
-      "date_text": "Sat, Dec 19, at 11:59 PM",
-      "file": "upcoming/clone_special_raid_day.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/clone-special-raid-day-2026/"
-    },
     {
       "id": "chingling_hatch_day",
       "title": "Chingling Hatch Day",

@@ -151,7 +151,13 @@
       "id": "gone_fishing",
       "file": "current/gone_fishing.json"
     },
-    "official_matches": []
+    "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "Gather your crew for Wishiwashi's debut during the Gone Fishing event!",
+        "url": "https://pokemongo.com/news/gone-fishing-2027"
+      }
+    ]
   },
   {
     "event": {
@@ -170,6 +176,26 @@
         "source": "Official Pokémon GO",
         "title": "Celebrate the start of 2027 with Pokemon GO's New Year's event!",
         "url": "https://pokemongo.com/news/new-years-2027"
+      }
+    ]
+  },
+  {
+    "event": {
+      "source": "LeekDuck",
+      "status": "current",
+      "category": "Raid Day",
+      "title": "Clone Special Raid Day",
+      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "date_text": "Sat, Dec 19, at 11:59 PM",
+      "raw_text": "Raid Day Raid Day Clone Special Raid Day Ends: Sat, Dec 19, at 11:59 PM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "clone_special_raid_day",
+      "file": "current/clone_special_raid_day.json"
+    },
+    "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "Clone Pokemon strike back during Clone Special Raid Day!",
+        "url": "https://pokemongo.com/news/clone-special-raid-day-2026"
       }
     ]
   },
@@ -262,40 +288,6 @@
       "file": "current/pokemon_go_and_duolingo_timed_research.json"
     },
     "official_matches": []
-  },
-  {
-    "event": {
-      "source": "LeekDuck",
-      "status": "current",
-      "category": "Event",
-      "title": "Minior Showers: Geminids 2026",
-      "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-      "date_text": "Wed, Dec 16, at 11:59 PM",
-      "raw_text": "Event Event Minior Showers: Geminids 2026 Ends: Wed, Dec 16, at 11:59 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "minior_showers_geminids_2026",
-      "file": "current/minior_showers_geminids_2026.json"
-    },
-    "official_matches": []
-  },
-  {
-    "event": {
-      "source": "LeekDuck",
-      "status": "upcoming",
-      "category": "Raid Day",
-      "title": "Clone Special Raid Day",
-      "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-      "date_text": "Sat, Dec 19, at 11:59 PM",
-      "raw_text": "Raid Day Raid Day Clone Special Raid Day Ends: Sat, Dec 19, at 11:59 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "clone_special_raid_day",
-      "file": "upcoming/clone_special_raid_day.json"
-    },
-    "official_matches": [
-      {
-        "source": "Official Pokémon GO",
-        "title": "Clone Pokemon strike back during Clone Special Raid Day!",
-        "url": "https://pokemongo.com/news/clone-special-raid-day-2026"
-      }
-    ]
   },
   {
     "event": {

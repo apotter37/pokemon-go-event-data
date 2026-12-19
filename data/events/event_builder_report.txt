@@ -1,14 +1,14 @@
 Pokemon GO Event Builder Report
 ========================================
-Events kept after cleanup: 25
+Events kept after cleanup: 24
 Current events: 17
-Upcoming events: 8
-Official news items found: 12
+Upcoming events: 7
+Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 527
-Unmatched candidates: 32
-No-match debug rows: 32
+Matched entries: 611
+Unmatched candidates: 31
+No-match debug rows: 31
 
 Events written:
 - [current] Event: Research adidas × Pokemon Timed Research
@@ -53,7 +53,7 @@ Events written:
   URL: https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/
 - [current] Event: Gone Fishing
   Date: Mon, Jan 25, at 8:00 PM
-  Entries: 0
+  Entries: 56
   File: current/gone_fishing.json
   URL: https://leekduck.com/events/gone-fishing-2027/
 - [current] Event: New Year's 2027
@@ -61,6 +61,11 @@ Events written:
   Entries: 61
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
+- [current] Raid Day: Clone Special Raid Day
+  Date: Sat, Dec 19, at 11:59 PM
+  Entries: 9
+  File: current/clone_special_raid_day.json
+  URL: https://leekduck.com/events/clone-special-raid-day-2026/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
@@ -91,16 +96,6 @@ Events written:
   Entries: 18
   File: current/pokemon_go_and_duolingo_timed_research.json
   URL: https://leekduck.com/events/duolingo-timed-research-2026/
-- [current] Event: Minior Showers: Geminids 2026
-  Date: Wed, Dec 16, at 11:59 PM
-  Entries: 0
-  File: current/minior_showers_geminids_2026.json
-  URL: https://leekduck.com/events/minior-showers-geminids-2026/
-- [upcoming] Raid Day: Clone Special Raid Day
-  Date: Sat, Dec 19, at 11:59 PM
-  Entries: 9
-  File: upcoming/clone_special_raid_day.json
-  URL: https://leekduck.com/events/clone-special-raid-day-2026/
 - [upcoming] Event: Chingling Hatch Day
   Date: Sat, Dec 26, at 5:00 PM
   Entries: 4
