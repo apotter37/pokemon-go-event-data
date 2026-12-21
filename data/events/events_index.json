@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 05:26:45",
+  "generated_at": "2026-12-21 21:01:41",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -94,15 +94,6 @@
       "file": "current/new_year_s_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/new-years-2027/"
-    },
-    {
-      "id": "clone_special_raid_day",
-      "title": "Clone Special Raid Day",
-      "category": "Raid Day",
-      "date_text": "Sat, Dec 19, at 11:59 PM",
-      "file": "current/clone_special_raid_day.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/clone-special-raid-day-2026/"
     },
     {
       "id": "minior_showers_eta_aquariids_2027",

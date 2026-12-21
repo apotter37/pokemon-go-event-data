@@ -1,12 +1,12 @@
 Pokemon GO Event Builder Report
 ========================================
-Events kept after cleanup: 24
-Current events: 17
+Events kept after cleanup: 23
+Current events: 16
 Upcoming events: 7
 Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 611
+Matched entries: 625
 Unmatched candidates: 31
 No-match debug rows: 31
 
@@ -33,7 +33,7 @@ Events written:
   URL: https://leekduck.com/events/holiday-gift-timed-research/
 - [current] Event: Winter Holiday 2026
   Date: Mon, Dec 28, at 8:00 PM
-  Entries: 49
+  Entries: 69
   File: current/winter_holiday_2026.json
   URL: https://leekduck.com/events/winter-holiday-2026/
 - [current] Event: Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (January 26, 2027)
@@ -61,11 +61,6 @@ Events written:
   Entries: 61
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
-- [current] Raid Day: Clone Special Raid Day
-  Date: Sat, Dec 19, at 11:59 PM
-  Entries: 9
-  File: current/clone_special_raid_day.json
-  URL: https://leekduck.com/events/clone-special-raid-day-2026/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
