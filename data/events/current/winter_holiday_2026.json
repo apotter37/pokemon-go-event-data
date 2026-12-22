@@ -6,7 +6,7 @@
   "date_text": "Mon, Dec 28, at 8:00 PM",
   "source": "LeekDuck",
   "source_url": "https://leekduck.com/events/winter-holiday-2026/",
-  "generated_at": "2026-12-21 21:01:08",
+  "generated_at": "2026-12-22 06:37:48",
   "entries": [
     {
       "dex": 225,
@@ -366,7 +366,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Winter Attire Sudowoodo"
+      "source_text": "Winter Attire Sudowoodo 100% IV CP Level 20 1227 Level 25 1534 Weather boosted in"
     },
     {
       "dex": 185,
@@ -381,7 +381,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Winter Attire Sudowoodo"
+      "source_text": "Winter Attire Sudowoodo 100% IV CP Level 20 1227 Level 25 1534 Weather boosted in"
     },
     {
       "dex": 194,
@@ -432,6 +432,36 @@
       "dex": 362,
       "name": "Glalie",
       "uri": "file:///android_asset/Pokemon/Mega/Glalie_mega.png",
+      "label": "Raids — Day 2 — Mega — Normal",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Mega",
+      "source_text": "Mega Glalie is in Mega Raids from December 23 at 6:00 a.m. to December 29 at 10:00 p.m. local time."
+    },
+    {
+      "dex": 362,
+      "name": "Glalie",
+      "uri": "file:///android_asset/Pokemon/Mega/Shiny/Glalie_mega_shiny.png",
+      "label": "Raids — Day 2 — Mega — Shiny",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Mega",
+      "source_text": "Mega Glalie 100% IV CP Level 20 1203 Level 25 1504 Weather boosted in"
+    },
+    {
+      "dex": 362,
+      "name": "Glalie",
+      "uri": "file:///android_asset/Pokemon/Mega/Glalie_mega.png",
       "label": "Raids — Friday — Mega — Normal",
       "availability": "Raid",
       "section": "Raids",
@@ -442,6 +472,36 @@
       "costume_hint": "",
       "form_hint": "Mega",
       "source_text": "Golden Razz Berry ×1 Glalie Mega Energy ×1000"
+    },
+    {
+      "dex": 465,
+      "name": "Tangrowth",
+      "uri": "file:///android_asset/Pokemon/Normal/Tangrowth.png",
+      "label": "Raids — Day 2 — Normal",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Tangrowth 100% IV CP Level 20 1731 Level 25 2164 Weather boosted in"
+    },
+    {
+      "dex": 465,
+      "name": "Tangrowth",
+      "uri": "file:///android_asset/Pokemon/Shiny/Tangrowth_shiny.png",
+      "label": "Raids — Day 2 — Shiny",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Tangrowth 100% IV CP Level 20 1731 Level 25 2164 Weather boosted in"
     },
     {
       "dex": 702,
@@ -456,7 +516,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Attire Dedenne"
+      "source_text": "Holiday Attire Dedenne 100% IV CP Level 20 1051 Level 25 1315 Weather boosted in"
     },
     {
       "dex": 702,
@@ -471,7 +531,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Attire Dedenne"
+      "source_text": "Holiday Attire Dedenne 100% IV CP Level 20 1051 Level 25 1315 Weather boosted in"
     },
     {
       "dex": 737,
@@ -486,7 +546,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Winter Attire Charjabug"
+      "source_text": "Winter Attire Charjabug 100% IV CP Level 20 970 Level 25 1212 Weather boosted in"
     },
     {
       "dex": 737,
@@ -501,7 +561,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Winter Attire Charjabug"
+      "source_text": "Winter Attire Charjabug 100% IV CP Level 20 970 Level 25 1212 Weather boosted in"
     },
     {
       "dex": 831,
@@ -516,7 +576,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Wooloo"
+      "source_text": "Holiday Wooloo 100% IV CP Level 20 403 Level 25 504 Weather boosted in"
     },
     {
       "dex": 831,
@@ -531,7 +591,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Wooloo"
+      "source_text": "Holiday Wooloo 100% IV CP Level 20 403 Level 25 504 Weather boosted in"
     },
     {
       "dex": 837,
@@ -546,7 +606,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Rolycoly"
+      "source_text": "Rolycoly 100% IV CP Level 20 349 Level 25 437 Weather boosted in"
     },
     {
       "dex": 837,
@@ -561,7 +621,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Rolycoly"
+      "source_text": "Rolycoly 100% IV CP Level 20 349 Level 25 437 Weather boosted in"
     },
     {
       "dex": 837,
@@ -624,6 +684,36 @@
       "source_text": "Coalossal"
     },
     {
+      "dex": 980,
+      "name": "Clodsire",
+      "uri": "file:///android_asset/Pokemon/Normal/Clodsire.png",
+      "label": "Raids — Day 2 — Normal",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Clodsire 100% IV CP Level 20 1115 Level 25 1394 Weather boosted in"
+    },
+    {
+      "dex": 980,
+      "name": "Clodsire",
+      "uri": "file:///android_asset/Pokemon/Shiny/Clodsire_shiny.png",
+      "label": "Raids — Day 2 — Shiny",
+      "availability": "Raid",
+      "section": "Raids",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Clodsire 100% IV CP Level 20 1115 Level 25 1394 Weather boosted in"
+    },
+    {
       "dex": 225,
       "name": "Delibird",
       "uri": "file:///android_asset/Pokemon/Costume/Delibird_holiday.png",
@@ -657,6 +747,21 @@
       "dex": 114,
       "name": "Tangela",
       "uri": "file:///android_asset/Pokemon/Normal/Tangela.png",
+      "label": "Wild Encounters — Day 2 — Normal",
+      "availability": "Wild",
+      "section": "Wild Encounters",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Tangela 100% IV CP Level 30 1918 Level 35 2078 Weather boosted in"
+    },
+    {
+      "dex": 114,
+      "name": "Tangela",
+      "uri": "file:///android_asset/Pokemon/Normal/Tangela.png",
       "label": "Wild Encounters — Day 2 — Paldean — Normal",
       "availability": "Wild",
       "section": "Wild Encounters",
@@ -666,7 +771,37 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "You might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
+      "source_text": "If you're lucky, you might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
+    },
+    {
+      "dex": 114,
+      "name": "Tangela",
+      "uri": "file:///android_asset/Pokemon/Shiny/Tangela_shiny.png",
+      "label": "Wild Encounters — Day 2 — Paldean — Shiny",
+      "availability": "Wild",
+      "section": "Wild Encounters",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "If you're lucky, you might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
+    },
+    {
+      "dex": 114,
+      "name": "Tangela",
+      "uri": "file:///android_asset/Pokemon/Shiny/Tangela_shiny.png",
+      "label": "Wild Encounters — Day 2 — Shiny",
+      "availability": "Wild",
+      "section": "Wild Encounters",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Winter Attire Tangela 100% IV CP Level 30 1918 Level 35 2078 Weather boosted in"
     },
     {
       "dex": 114,
@@ -711,7 +846,22 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Paldean",
-      "source_text": "You might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
+      "source_text": "If you're lucky, you might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
+    },
+    {
+      "dex": 194,
+      "name": "Wooper",
+      "uri": "file:///android_asset/Pokemon/Paldean/Shiny/Wooper_paldean_shiny.png",
+      "label": "Wild Encounters — Day 2 — Paldean — Shiny",
+      "availability": "Wild",
+      "section": "Wild Encounters",
+      "day": "Day 2",
+      "habitat": "",
+      "shiny": true,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "Paldean",
+      "source_text": "If you're lucky, you might also encounter Tangela wearing holiday attire and Paldean Wooper wearing holiday attire !"
     },
     {
       "dex": 194,
@@ -756,7 +906,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Delibird"
+      "source_text": "Holiday Delibird 100% IV CP Level 30 938 Level 35 1016 Weather boosted in"
     },
     {
       "dex": 225,
@@ -771,7 +921,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Holiday Delibird"
+      "source_text": "Holiday Delibird 100% IV CP Level 30 938 Level 35 1016 Weather boosted in"
     },
     {
       "dex": 361,
@@ -786,7 +936,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Snorunt"
+      "source_text": "Snorunt 100% IV CP Level 30 761 Level 35 824 Weather boosted in"
     },
     {
       "dex": 361,
@@ -801,7 +951,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Snorunt"
+      "source_text": "Snorunt 100% IV CP Level 30 761 Level 35 824 Weather boosted in"
     },
     {
       "dex": 459,
@@ -816,7 +966,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Snover"
+      "source_text": "Snover 100% IV CP Level 30 994 Level 35 1076 Weather boosted in"
     },
     {
       "dex": 459,
@@ -831,7 +981,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Snover"
+      "source_text": "Snover 100% IV CP Level 30 994 Level 35 1076 Weather boosted in"
     },
     {
       "dex": 465,
@@ -891,7 +1041,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Galarian",
-      "source_text": "Galarian Darumaka"
+      "source_text": "Galarian Darumaka 100% IV CP Level 30 1236 Level 35 1339 Weather boosted in"
     },
     {
       "dex": 554,
@@ -906,7 +1056,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "Galarian",
-      "source_text": "Galarian Darumaka"
+      "source_text": "Galarian Darumaka 100% IV CP Level 30 1236 Level 35 1339 Weather boosted in"
     },
     {
       "dex": 582,
@@ -921,7 +1071,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Vanillite"
+      "source_text": "Vanillite 100% IV CP Level 30 886 Level 35 959 Weather boosted in"
     },
     {
       "dex": 582,
@@ -936,7 +1086,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Vanillite"
+      "source_text": "Vanillite 100% IV CP Level 30 886 Level 35 959 Weather boosted in"
     },
     {
       "dex": 615,
@@ -951,7 +1101,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Cryogonal"
+      "source_text": "Cryogonal 100% IV CP Level 30 2398 Level 35 2598 Weather boosted in"
     },
     {
       "dex": 615,
@@ -966,7 +1116,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Cryogonal"
+      "source_text": "Cryogonal 100% IV CP Level 30 2398 Level 35 2598 Weather boosted in"
     },
     {
       "dex": 618,
@@ -996,7 +1146,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Bergmite"
+      "source_text": "Bergmite 100% IV CP Level 30 1041 Level 35 1128 Weather boosted in"
     },
     {
       "dex": 712,
@@ -1011,7 +1161,7 @@
       "costume": false,
       "costume_hint": "",
       "form_hint": "",
-      "source_text": "Bergmite"
+      "source_text": "Bergmite 100% IV CP Level 30 1041 Level 35 1128 Weather boosted in"
     },
     {
       "dex": 980,
