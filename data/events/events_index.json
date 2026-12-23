@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 05:52:52",
+  "generated_at": "2026-12-23 18:57:56",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -22,15 +22,6 @@
       "file": "current/minior_showers_southern_delta_aquariids_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
-    },
-    {
-      "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_december_15_2026",
-      "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "category": "Event",
-      "date_text": "Mon, Dec 21, at 8:00 PM",
-      "file": "current/choose_your_path_choose_your_path_choose_your_path_daydream_destinations_december_15_2026.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/"
     },
     {
       "id": "holiday_gift_timed_research",
