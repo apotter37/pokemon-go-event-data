@@ -6,7 +6,7 @@
   "date_text": "Mon, Dec 28, at 8:00 PM",
   "source": "LeekDuck",
   "source_url": "https://leekduck.com/events/winter-holiday-2026/",
-  "generated_at": "2026-12-24 05:56:41",
+  "generated_at": "2026-12-24 18:41:06",
   "entries": [
     {
       "dex": 225,
@@ -742,6 +742,51 @@
       "costume_hint": "",
       "form_hint": "Mega",
       "source_text": "Power up Pokemon 15 times REWARD ×25 Glalie Mega Energy ×25"
+    },
+    {
+      "dex": 185,
+      "name": "Sudowoodo",
+      "uri": "file:///android_asset/Pokemon/Normal/Sudowoodo.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Claim Reward! Winter Attire Sudowoodo"
+    },
+    {
+      "dex": 225,
+      "name": "Delibird",
+      "uri": "file:///android_asset/Pokemon/Normal/Delibird.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "Claim Reward! Holiday Delibird"
+    },
+    {
+      "dex": 837,
+      "name": "Rolycoly",
+      "uri": "file:///android_asset/Pokemon/Normal/Rolycoly.png",
+      "label": "Timed Research — Friday — Normal",
+      "availability": "Research",
+      "section": "Timed Research",
+      "day": "Friday",
+      "habitat": "",
+      "shiny": false,
+      "costume": false,
+      "costume_hint": "",
+      "form_hint": "",
+      "source_text": "REWARDS Rolycoly"
     },
     {
       "dex": 114,
