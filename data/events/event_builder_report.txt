@@ -1,8 +1,8 @@
 Pokemon GO Event Builder Report
 ========================================
 Events kept after cleanup: 22
-Current events: 15
-Upcoming events: 7
+Current events: 16
+Upcoming events: 6
 Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
@@ -56,6 +56,11 @@ Events written:
   Entries: 61
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
+- [current] Event: Chingling Hatch Day
+  Date: Sat, Dec 26, at 5:00 PM
+  Entries: 4
+  File: current/chingling_hatch_day.json
+  URL: https://leekduck.com/events/chingling-hatch-day-2026/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
@@ -86,11 +91,6 @@ Events written:
   Entries: 18
   File: current/pokemon_go_and_duolingo_timed_research.json
   URL: https://leekduck.com/events/duolingo-timed-research-2026/
-- [upcoming] Event: Chingling Hatch Day
-  Date: Sat, Dec 26, at 5:00 PM
-  Entries: 4
-  File: upcoming/chingling_hatch_day.json
-  URL: https://leekduck.com/events/chingling-hatch-day-2026/
 - [upcoming] Raid Day: Raid Day February 2027
   Date: Sat, Feb 13, at 5:00 PM
   Entries: 0

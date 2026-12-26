@@ -170,6 +170,26 @@
       "source": "LeekDuck",
       "status": "current",
       "category": "Event",
+      "title": "Chingling Hatch Day",
+      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "date_text": "Sat, Dec 26, at 5:00 PM",
+      "raw_text": "Event Event Chingling Hatch Day Ends: Sat, Dec 26, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
+      "id": "chingling_hatch_day",
+      "file": "current/chingling_hatch_day.json"
+    },
+    "official_matches": [
+      {
+        "source": "Official Pokémon GO",
+        "title": "A ringing good time awaits on Chingling Hatch Day!",
+        "url": "https://pokemongo.com/news/chingling-hatch-day-2026"
+      }
+    ]
+  },
+  {
+    "event": {
+      "source": "LeekDuck",
+      "status": "current",
+      "category": "Event",
       "title": "Minior Showers: Eta Aquariids 2027",
       "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
       "date_text": "Sat, May 8, at 11:59 PM",
@@ -254,26 +274,6 @@
       "file": "current/pokemon_go_and_duolingo_timed_research.json"
     },
     "official_matches": []
-  },
-  {
-    "event": {
-      "source": "LeekDuck",
-      "status": "upcoming",
-      "category": "Event",
-      "title": "Chingling Hatch Day",
-      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-      "date_text": "Sat, Dec 26, at 5:00 PM",
-      "raw_text": "Event Event Chingling Hatch Day Ends: Sat, Dec 26, at 5:00 PM Local Time Ends: 0 days 0 hours 0 min",
-      "id": "chingling_hatch_day",
-      "file": "upcoming/chingling_hatch_day.json"
-    },
-    "official_matches": [
-      {
-        "source": "Official Pokémon GO",
-        "title": "A ringing good time awaits on Chingling Hatch Day!",
-        "url": "https://pokemongo.com/news/chingling-hatch-day-2026"
-      }
-    ]
   },
   {
     "event": {

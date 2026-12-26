@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 18:41:02",
+  "generated_at": "2026-12-26 05:44:49",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -87,6 +87,15 @@
       "source_url": "https://leekduck.com/events/new-years-2027/"
     },
     {
+      "id": "chingling_hatch_day",
+      "title": "Chingling Hatch Day",
+      "category": "Event",
+      "date_text": "Sat, Dec 26, at 5:00 PM",
+      "file": "current/chingling_hatch_day.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/chingling-hatch-day-2026/"
+    },
+    {
       "id": "minior_showers_eta_aquariids_2027",
       "title": "Minior Showers: Eta Aquariids 2027",
       "category": "Event",
@@ -142,15 +151,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "chingling_hatch_day",
-      "title": "Chingling Hatch Day",
-      "category": "Event",
-      "date_text": "Sat, Dec 26, at 5:00 PM",
-      "file": "upcoming/chingling_hatch_day.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/chingling-hatch-day-2026/"
-    },
     {
       "id": "raid_day_february_2027",
       "title": "Raid Day February 2027",
