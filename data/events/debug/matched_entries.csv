@@ -241,12 +241,12 @@ gone_fishing,Gone Fishing,Tatsugiri,True,Shiny/Tatsugiri_droopy_shiny.png,Bonuse
 gone_fishing,Gone Fishing,Tatsugiri,False,Normal/Tatsugiri.png,Bonuses — Normal,Bonus,Bonuses,,,Tatsugiri (Curly)
 gone_fishing,Gone Fishing,Wishiwashi,False,Normal/Wishiwashi.png,Lure Encounters — Normal,Wild,Lure Encounters,,,"Shiny Wishiwashi and Shiny Arrokuda are not available. The other announced wild, Rainy Lure Module, and raid Pokemon have a chance to be Shiny."
 gone_fishing,Gone Fishing,Wishiwashi,True,Shiny/Wishiwashi_school_shiny.png,Lure Encounters — Shiny,Wild,Lure Encounters,,,"Shiny Wishiwashi and Shiny Arrokuda are not available. The other announced wild, Rainy Lure Module, and raid Pokemon have a chance to be Shiny."
-new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Field Research — Normal,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
-new_year_s_2027,New Year's 2027,Popplio,True,Shiny/Popplio_shiny.png,Field Research — Shiny,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
-new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Field Research — Normal,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
-new_year_s_2027,New Year's 2027,Aipom,True,Shiny/Aipom_shiny.png,Field Research — Shiny,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
-new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Field Research — Normal,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
-new_year_s_2027,New Year's 2027,Abra,True,Shiny/Abra_shiny.png,Field Research — Shiny,Research,Field Research,,,Increased chance to encounter Shiny Abra Shiny Aipom and Shiny Popplio from Field Research and Timed Research
+new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Field Research — Normal,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
+new_year_s_2027,New Year's 2027,Popplio,True,Shiny/Popplio_shiny.png,Field Research — Shiny,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
+new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Field Research — Normal,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
+new_year_s_2027,New Year's 2027,Aipom,True,Shiny/Aipom_shiny.png,Field Research — Shiny,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
+new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Field Research — Normal,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
+new_year_s_2027,New Year's 2027,Abra,True,Shiny/Abra_shiny.png,Field Research — Shiny,Research,Field Research,,,"Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research"
 new_year_s_2027,New Year's 2027,Pichu,False,Normal/Pichu.png,Eggs — Normal,Egg,Eggs,,,Pichu
 new_year_s_2027,New Year's 2027,Pichu,True,Shiny/Pichu_shiny.png,Eggs — Shiny,Egg,Eggs,,,Pichu
 new_year_s_2027,New Year's 2027,Pichu,False,Normal/Pichu.png,Eggs — Normal,Egg,Eggs,,,Pichu
