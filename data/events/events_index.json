@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 06:11:17",
+  "generated_at": "2026-12-28 22:21:29",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -85,15 +85,6 @@
       "file": "current/new_year_s_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/new-years-2027/"
-    },
-    {
-      "id": "chingling_hatch_day",
-      "title": "Chingling Hatch Day",
-      "category": "Event",
-      "date_text": "Sat, Dec 26, at 5:00 PM",
-      "file": "current/chingling_hatch_day.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/chingling-hatch-day-2026/"
     },
     {
       "id": "minior_showers_eta_aquariids_2027",

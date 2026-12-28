@@ -1,12 +1,12 @@
 Pokemon GO Event Builder Report
 ========================================
-Events kept after cleanup: 22
-Current events: 16
+Events kept after cleanup: 21
+Current events: 15
 Upcoming events: 6
 Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 639
+Matched entries: 693
 Unmatched candidates: 31
 No-match debug rows: 31
 
@@ -53,14 +53,9 @@ Events written:
   URL: https://leekduck.com/events/gone-fishing-2027/
 - [current] Event: New Year's 2027
   Date: Mon, Jan 4, at 8:00 PM
-  Entries: 61
+  Entries: 112
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
-- [current] Event: Chingling Hatch Day
-  Date: Sat, Dec 26, at 5:00 PM
-  Entries: 4
-  File: current/chingling_hatch_day.json
-  URL: https://leekduck.com/events/chingling-hatch-day-2026/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
