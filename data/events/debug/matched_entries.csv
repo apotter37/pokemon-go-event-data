@@ -320,17 +320,17 @@ new_year_s_2027,New Year's 2027,Delphox,False,Normal/Delphox.png,Timed Research 
 new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Timed Research — Galarian — Normal,Research,Timed Research,,,"Encounters with Abra, Medicham, Delphox, Grumpig, and Galarian Mr. Mime."
 new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Timed Research — Normal,Research,Timed Research,,,Abra
 new_year_s_2027,New Year's 2027,Abra,True,Shiny/Abra_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Abra
-new_year_s_2027,New Year's 2027,Mr. Mime,False,Galarian/Mr._Mime_galarian.png,Timed Research — Galarian — Normal,Research,Timed Research,,,Galarian Mr. Mime
-new_year_s_2027,New Year's 2027,Mr. Mime,True,Galarian/Shiny/Mr._Mime_galarian_shiny.png,Timed Research — Galarian — Shiny,Research,Timed Research,,,Galarian Mr. Mime
 new_year_s_2027,New Year's 2027,Medicham,False,Normal/Medicham.png,Timed Research — Normal,Research,Timed Research,,,Medicham
 new_year_s_2027,New Year's 2027,Medicham,True,Shiny/Medicham_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Medicham
 new_year_s_2027,New Year's 2027,Medicham,False,Normal/Medicham.png,Timed Research — Normal,Research,Timed Research,,,Medicham
-new_year_s_2027,New Year's 2027,Grumpig,False,Normal/Grumpig.png,Timed Research — Normal,Research,Timed Research,,,Grumpig
-new_year_s_2027,New Year's 2027,Grumpig,True,Shiny/Grumpig_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Grumpig
-new_year_s_2027,New Year's 2027,Grumpig,False,Normal/Grumpig.png,Timed Research — Normal,Research,Timed Research,,,Grumpig
 new_year_s_2027,New Year's 2027,Delphox,False,Normal/Delphox.png,Timed Research — Normal,Research,Timed Research,,,Delphox
 new_year_s_2027,New Year's 2027,Delphox,True,Shiny/Delphox_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Delphox
 new_year_s_2027,New Year's 2027,Delphox,False,Normal/Delphox.png,Timed Research — Normal,Research,Timed Research,,,Delphox
+new_year_s_2027,New Year's 2027,Grumpig,False,Normal/Grumpig.png,Timed Research — Normal,Research,Timed Research,,,Grumpig
+new_year_s_2027,New Year's 2027,Grumpig,True,Shiny/Grumpig_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Grumpig
+new_year_s_2027,New Year's 2027,Grumpig,False,Normal/Grumpig.png,Timed Research — Normal,Research,Timed Research,,,Grumpig
+new_year_s_2027,New Year's 2027,Mr. Mime,False,Galarian/Mr._Mime_galarian.png,Timed Research — Galarian — Normal,Research,Timed Research,,,Galarian Mr. Mime
+new_year_s_2027,New Year's 2027,Mr. Mime,True,Galarian/Shiny/Mr._Mime_galarian_shiny.png,Timed Research — Galarian — Shiny,Research,Timed Research,,,Galarian Mr. Mime
 new_year_s_2027,New Year's 2027,Mr. Mime,False,Galarian/Mr._Mime_galarian.png,Raids — Galarian — Normal,Raid,Raids,,,STEP 2 New Year's 2027 Timed Research (2/3) Make 5 Curveball Throws Abra Make 10 Curveball Throws Abra Make 20 Curveball Throws Abra Make 25 Curveball Throws Abra Make 30 Curveball Throws Abra Hatch 5 Eggs Medicham Win 3 raids Delphox Complete 10 Field Research tasks Grumpig REWARDS Galarian Mr. Mime ×5 ×2027
 new_year_s_2027,New Year's 2027,Medicham,False,Normal/Medicham.png,Raids — Galarian — Normal,Raid,Raids,,,STEP 2 New Year's 2027 Timed Research (2/3) Make 5 Curveball Throws Abra Make 10 Curveball Throws Abra Make 20 Curveball Throws Abra Make 25 Curveball Throws Abra Make 30 Curveball Throws Abra Hatch 5 Eggs Medicham Win 3 raids Delphox Complete 10 Field Research tasks Grumpig REWARDS Galarian Mr. Mime ×5 ×2027
 new_year_s_2027,New Year's 2027,Grumpig,False,Normal/Grumpig.png,Raids — Galarian — Normal,Raid,Raids,,,STEP 2 New Year's 2027 Timed Research (2/3) Make 5 Curveball Throws Abra Make 10 Curveball Throws Abra Make 20 Curveball Throws Abra Make 25 Curveball Throws Abra Make 30 Curveball Throws Abra Hatch 5 Eggs Medicham Win 3 raids Delphox Complete 10 Field Research tasks Grumpig REWARDS Galarian Mr. Mime ×5 ×2027
@@ -349,19 +349,19 @@ new_year_s_2027,New Year's 2027,Machamp,False,Normal/Machamp.png,Timed Research 
 new_year_s_2027,New Year's 2027,Marowak,False,Alolan/Marowak_alolan.png,Timed Research — Alolan — Normal,Research,Timed Research,,,"Encounters with Aipom, Machamp, Alolan Marowak, Emolga, and Gardevoir."
 new_year_s_2027,New Year's 2027,Emolga,False,Normal/Emolga.png,Timed Research — Alolan — Normal,Research,Timed Research,,,"Encounters with Aipom, Machamp, Alolan Marowak, Emolga, and Gardevoir."
 new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Timed Research — Alolan — Normal,Research,Timed Research,,,"Encounters with Aipom, Machamp, Alolan Marowak, Emolga, and Gardevoir."
+new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Timed Research — Normal,Research,Timed Research,,,Aipom
+new_year_s_2027,New Year's 2027,Aipom,True,Shiny/Aipom_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Aipom
 new_year_s_2027,New Year's 2027,Machamp,False,Normal/Machamp.png,Timed Research — Normal,Research,Timed Research,,,Machamp
 new_year_s_2027,New Year's 2027,Machamp,True,Shiny/Machamp_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Machamp
 new_year_s_2027,New Year's 2027,Machamp,False,Normal/Machamp.png,Timed Research — Normal,Research,Timed Research,,,Machamp
 new_year_s_2027,New Year's 2027,Marowak,False,Alolan/Marowak_alolan.png,Timed Research — Alolan — Normal,Research,Timed Research,,,Alolan Marowak
 new_year_s_2027,New Year's 2027,Marowak,True,Alolan/Shiny/Marowak_alolan_shiny.png,Timed Research — Alolan — Shiny,Research,Timed Research,,,Alolan Marowak
-new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Timed Research — Normal,Research,Timed Research,,,Aipom
-new_year_s_2027,New Year's 2027,Aipom,True,Shiny/Aipom_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Aipom
-new_year_s_2027,New Year's 2027,Gardevoir,False,Normal/Gardevoir.png,Timed Research — Normal,Research,Timed Research,,,Gardevoir
-new_year_s_2027,New Year's 2027,Gardevoir,True,Shiny/Gardevoir_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Gardevoir
-new_year_s_2027,New Year's 2027,Gardevoir,False,Normal/Gardevoir.png,Timed Research — Normal,Research,Timed Research,,,Gardevoir
 new_year_s_2027,New Year's 2027,Emolga,False,Normal/Emolga.png,Timed Research — Normal,Research,Timed Research,,,Emolga
 new_year_s_2027,New Year's 2027,Emolga,True,Shiny/Emolga_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Emolga
 new_year_s_2027,New Year's 2027,Emolga,False,Normal/Emolga.png,Timed Research — Normal,Research,Timed Research,,,Emolga
+new_year_s_2027,New Year's 2027,Gardevoir,False,Normal/Gardevoir.png,Timed Research — Normal,Research,Timed Research,,,Gardevoir
+new_year_s_2027,New Year's 2027,Gardevoir,True,Shiny/Gardevoir_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Gardevoir
+new_year_s_2027,New Year's 2027,Gardevoir,False,Normal/Gardevoir.png,Timed Research — Normal,Research,Timed Research,,,Gardevoir
 new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Raids — Normal,Raid,Raids,,,Spin 10 PokeStops or Gyms Aipom
 new_year_s_2027,New Year's 2027,Machamp,False,Normal/Machamp.png,Eggs — Normal,Egg,Eggs,,,Hatch 5 Eggs Machamp
 new_year_s_2027,New Year's 2027,Marowak,False,Alolan/Marowak_alolan.png,Raids — Alolan — Normal,Raid,Raids,,,Win 3 raids Alolan Marowak
@@ -372,16 +372,16 @@ new_year_s_2027,New Year's 2027,Girafarig,False,Normal/Girafarig.png,Timed Resea
 new_year_s_2027,New Year's 2027,Mamoswine,False,Normal/Mamoswine.png,Timed Research — Normal,Research,Timed Research,,,"Encounters with Popplio, Donphan, Girafarig, Pyroar, and Mamoswine."
 new_year_s_2027,New Year's 2027,Donphan,False,Normal/Donphan.png,Timed Research — Normal,Research,Timed Research,,,"Encounters with Popplio, Donphan, Girafarig, Pyroar, and Mamoswine."
 new_year_s_2027,New Year's 2027,Pyroar,False,Normal/Pyroar.png,Timed Research — Normal,Research,Timed Research,,,"Encounters with Popplio, Donphan, Girafarig, Pyroar, and Mamoswine."
-new_year_s_2027,New Year's 2027,Girafarig,False,Normal/Girafarig.png,Timed Research — Normal,Research,Timed Research,,,Girafarig
-new_year_s_2027,New Year's 2027,Girafarig,True,Shiny/Girafarig_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Girafarig
-new_year_s_2027,New Year's 2027,Donphan,False,Normal/Donphan.png,Timed Research — Normal,Research,Timed Research,,,Donphan
-new_year_s_2027,New Year's 2027,Donphan,True,Shiny/Donphan_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Donphan
-new_year_s_2027,New Year's 2027,Mamoswine,False,Normal/Mamoswine.png,Timed Research — Normal,Research,Timed Research,,,Mamoswine
-new_year_s_2027,New Year's 2027,Mamoswine,True,Shiny/Mamoswine_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Mamoswine
-new_year_s_2027,New Year's 2027,Pyroar,False,Normal/Pyroar.png,Timed Research — Normal,Research,Timed Research,,,Pyroar
-new_year_s_2027,New Year's 2027,Pyroar,True,Shiny/Pyroar_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Pyroar
 new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Timed Research — Normal,Research,Timed Research,,,Popplio
 new_year_s_2027,New Year's 2027,Popplio,True,Shiny/Popplio_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Popplio
+new_year_s_2027,New Year's 2027,Donphan,False,Normal/Donphan.png,Timed Research — Normal,Research,Timed Research,,,Donphan
+new_year_s_2027,New Year's 2027,Donphan,True,Shiny/Donphan_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Donphan
+new_year_s_2027,New Year's 2027,Girafarig,False,Normal/Girafarig.png,Timed Research — Normal,Research,Timed Research,,,Girafarig
+new_year_s_2027,New Year's 2027,Girafarig,True,Shiny/Girafarig_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Girafarig
+new_year_s_2027,New Year's 2027,Pyroar,False,Normal/Pyroar.png,Timed Research — Normal,Research,Timed Research,,,Pyroar
+new_year_s_2027,New Year's 2027,Pyroar,True,Shiny/Pyroar_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Pyroar
+new_year_s_2027,New Year's 2027,Mamoswine,False,Normal/Mamoswine.png,Timed Research — Normal,Research,Timed Research,,,Mamoswine
+new_year_s_2027,New Year's 2027,Mamoswine,True,Shiny/Mamoswine_shiny.png,Timed Research — Shiny,Research,Timed Research,,,Mamoswine
 new_year_s_2027,New Year's 2027,Girafarig,False,Normal/Girafarig.png,Raids — Normal,Raid,Raids,,,New Year's 2027 Timed Research (2/3) Use 5 Berries to help catch Pokemon Popplio Use 10 Berries to help catch Pokemon Popplio Use 20 Berries to help catch Pokemon Popplio Use 25 Berries to help catch Pokemon Popplio Use 30 Berries to help catch Pokemon Popplio Hatch 5 Eggs Donphan Win 3 raids Girafarig Complete 10 Field Research tasks Pyroar
 new_year_s_2027,New Year's 2027,Donphan,False,Normal/Donphan.png,Raids — Normal,Raid,Raids,,,New Year's 2027 Timed Research (2/3) Use 5 Berries to help catch Pokemon Popplio Use 10 Berries to help catch Pokemon Popplio Use 20 Berries to help catch Pokemon Popplio Use 25 Berries to help catch Pokemon Popplio Use 30 Berries to help catch Pokemon Popplio Hatch 5 Eggs Donphan Win 3 raids Girafarig Complete 10 Field Research tasks Pyroar
 new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Raids — Normal,Raid,Raids,,,New Year's 2027 Timed Research (2/3) Use 5 Berries to help catch Pokemon Popplio Use 10 Berries to help catch Pokemon Popplio Use 20 Berries to help catch Pokemon Popplio Use 25 Berries to help catch Pokemon Popplio Use 30 Berries to help catch Pokemon Popplio Hatch 5 Eggs Donphan Win 3 raids Girafarig Complete 10 Field Research tasks Pyroar
@@ -392,6 +392,17 @@ new_year_s_2027,New Year's 2027,Mamoswine,False,Normal/Mamoswine.png,Field Resea
 new_year_s_2027,New Year's 2027,Popplio,False,Normal/Popplio.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio."
 new_year_s_2027,New Year's 2027,Aipom,False,Normal/Aipom.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio."
 new_year_s_2027,New Year's 2027,Abra,False,Normal/Abra.png,Field Research — Normal,Research,Field Research,,,"Event-themed Field Research tasks will be available. Complete them to earn 2,027 Stardust or encounters with Abra, Aipom, and Popplio."
+new_year_s_2027,New Year's 2027,Kadabra,False,Normal/Kadabra.png,Field Research — Normal,Research,Field Research,,,Kadabra
+new_year_s_2027,New Year's 2027,Kadabra,True,Shiny/Kadabra_shiny.png,Field Research — Shiny,Research,Field Research,,,Kadabra
+new_year_s_2027,New Year's 2027,Kadabra,False,Normal/Kadabra.png,Field Research — Normal,Research,Field Research,,,Kadabra
+new_year_s_2027,New Year's 2027,Alakazam,False,Normal/Alakazam.png,Field Research — Normal,Research,Field Research,,,Alakazam
+new_year_s_2027,New Year's 2027,Alakazam,True,Shiny/Alakazam_shiny.png,Field Research — Shiny,Research,Field Research,,,Alakazam
+new_year_s_2027,New Year's 2027,Alakazam,False,Normal/Alakazam.png,Field Research — Normal,Research,Field Research,,,Alakazam
+new_year_s_2027,New Year's 2027,Ambipom,False,Normal/Ambipom.png,Field Research — Normal,Research,Field Research,,,Ambipom
+new_year_s_2027,New Year's 2027,Ambipom,True,Shiny/Ambipom_shiny.png,Field Research — Shiny,Research,Field Research,,,Ambipom
+new_year_s_2027,New Year's 2027,Ambipom,False,Normal/Ambipom.png,Field Research — Normal,Research,Field Research,,,Ambipom
+new_year_s_2027,New Year's 2027,Brionne,False,Normal/Brionne.png,Field Research — Normal,Research,Field Research,,,Brionne
+new_year_s_2027,New Year's 2027,Primarina,False,Normal/Primarina.png,Field Research — Normal,Research,Field Research,,,Primarina
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_new_year.png,Raids — Day 1 — Costume — Normal,Raid,Raids,Day 1,,Four New Costumed Pikachu
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_2023.png,Raids — Day 1 — Cap — Normal,Raid,Raids,Day 1,,"Pikachu wearing costumes inspired by Elio and Selene will appear: Elio's cap, Selene's beanie, Elio's hat, and Selene's hat. All four appear in one-star raids on both event days."
 pokemon_go_tour_pokemon_go_tour_pokemon_go_tour_alola_global_2027,Pokémon GO Tour Pokémon GO Tour Pokémon GO Tour: Alola - Global 2027,Pikachu,False,Costume/Pikachu_2023.png,Raids — Day 1 — Cap — Normal,Raid,Raids,Day 1,,Pikachu wearing Elio's cap

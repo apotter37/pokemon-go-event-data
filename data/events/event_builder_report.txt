@@ -6,7 +6,7 @@ Upcoming events: 6
 Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
-Matched entries: 693
+Matched entries: 704
 Unmatched candidates: 31
 No-match debug rows: 31
 
@@ -53,7 +53,7 @@ Events written:
   URL: https://leekduck.com/events/gone-fishing-2027/
 - [current] Event: New Year's 2027
   Date: Mon, Jan 4, at 8:00 PM
-  Entries: 112
+  Entries: 120
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
 - [current] Event: Minior Showers: Eta Aquariids 2027
