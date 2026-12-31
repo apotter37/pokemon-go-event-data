@@ -25,28 +25,6 @@
     "source": "LeekDuck",
     "status": "current",
     "category": "Event",
-    "title": "Holiday Gift Timed Research",
-    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-    "date_text": "Mon, Dec 28, at 8:00 PM",
-    "raw_text": "Timed Research Timed Research Holiday Gift Timed Research Ends: Mon, Dec 28, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
-    "id": "holiday_gift_timed_research",
-    "file": "current/holiday_gift_timed_research.json"
-  },
-  {
-    "source": "LeekDuck",
-    "status": "current",
-    "category": "Event",
-    "title": "Winter Holiday 2026",
-    "url": "https://leekduck.com/events/winter-holiday-2026/",
-    "date_text": "Mon, Dec 28, at 8:00 PM",
-    "raw_text": "Event Event Winter Holiday 2026 Ends: Mon, Dec 28, at 8:00 PM Local Time Ends: 0 days 0 hours 0 min",
-    "id": "winter_holiday_2026",
-    "file": "current/winter_holiday_2026.json"
-  },
-  {
-    "source": "LeekDuck",
-    "status": "current",
-    "category": "Event",
     "title": "Choose Your Path Choose Your Path Choose Your Path: Daydream Destinations (January 26, 2027)",
     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
     "date_text": "Mon, Feb 1, at 8:00 PM",

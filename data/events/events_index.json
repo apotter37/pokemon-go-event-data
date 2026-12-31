@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 06:08:17",
+  "generated_at": "2026-12-31 19:47:48",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -22,24 +22,6 @@
       "file": "current/minior_showers_southern_delta_aquariids_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/"
-    },
-    {
-      "id": "holiday_gift_timed_research",
-      "title": "Holiday Gift Timed Research",
-      "category": "Event",
-      "date_text": "Mon, Dec 28, at 8:00 PM",
-      "file": "current/holiday_gift_timed_research.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/holiday-gift-timed-research/"
-    },
-    {
-      "id": "winter_holiday_2026",
-      "title": "Winter Holiday 2026",
-      "category": "Event",
-      "date_text": "Mon, Dec 28, at 8:00 PM",
-      "file": "current/winter_holiday_2026.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/winter-holiday-2026/"
     },
     {
       "id": "choose_your_path_choose_your_path_choose_your_path_daydream_destinations_january_26_2027",
