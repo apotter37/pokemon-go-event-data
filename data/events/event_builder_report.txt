@@ -1,8 +1,8 @@
 Pokemon GO Event Builder Report
 ========================================
 Events kept after cleanup: 19
-Current events: 13
-Upcoming events: 6
+Current events: 14
+Upcoming events: 5
 Official news items found: 13
 Pokemon names loaded: 1026
 Local asset files indexed: 9396
@@ -46,6 +46,11 @@ Events written:
   Entries: 126
   File: current/new_year_s_2027.json
   URL: https://leekduck.com/events/new-years-2027/
+- [current] Community Day: Treecko Community Day Classic
+  Date: Sat, Jan 2, at 5:00 PM
+  Entries: 14
+  File: current/treecko_community_day_classic.json
+  URL: https://leekduck.com/events/january-communitydayclassic2027/
 - [current] Event: Minior Showers: Eta Aquariids 2027
   Date: Sat, May 8, at 11:59 PM
   Entries: 0
@@ -91,11 +96,6 @@ Events written:
   Entries: 17
   File: upcoming/charcadet_community_day.json
   URL: https://leekduck.com/events/january-communityday2027/
-- [upcoming] Community Day: Treecko Community Day Classic
-  Date: Sat, Jan 2, at 5:00 PM
-  Entries: 14
-  File: upcoming/treecko_community_day_classic.json
-  URL: https://leekduck.com/events/january-communitydayclassic2027/
 - [upcoming] Raid Day: Super Mega Raid Day
   Date: Sat, Jan 30, at 5:00 PM
   Entries: 0

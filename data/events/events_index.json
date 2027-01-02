@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 19:46:05",
+  "generated_at": "2027-01-02 05:58:31",
   "source_priority": [
     "LeekDuck",
     "Official Pokémon GO"
@@ -67,6 +67,15 @@
       "file": "current/new_year_s_2027.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/new-years-2027/"
+    },
+    {
+      "id": "treecko_community_day_classic",
+      "title": "Treecko Community Day Classic",
+      "category": "Community Day",
+      "date_text": "Sat, Jan 2, at 5:00 PM",
+      "file": "current/treecko_community_day_classic.json",
+      "source": "LeekDuck",
+      "source_url": "https://leekduck.com/events/january-communitydayclassic2027/"
     },
     {
       "id": "minior_showers_eta_aquariids_2027",
@@ -150,15 +159,6 @@
       "file": "upcoming/charcadet_community_day.json",
       "source": "LeekDuck",
       "source_url": "https://leekduck.com/events/january-communityday2027/"
-    },
-    {
-      "id": "treecko_community_day_classic",
-      "title": "Treecko Community Day Classic",
-      "category": "Community Day",
-      "date_text": "Sat, Jan 2, at 5:00 PM",
-      "file": "upcoming/treecko_community_day_classic.json",
-      "source": "LeekDuck",
-      "source_url": "https://leekduck.com/events/january-communitydayclassic2027/"
     },
     {
       "id": "super_mega_raid_day",
